@@ -16,7 +16,6 @@ from . import service
 
 ORDER = 60
 DEFAULT_QUERY = "min_events=1&top=60&rank=events&self=false"
-SAMPLE_PAIRS = [("Thornfield", "Okafor"), ("Vance", "Reyes")]
 
 router = APIRouter(prefix="/api/compare", tags=["compare"])
 
@@ -37,11 +36,13 @@ def usage(thinkers: str, person: int, f=Depends(filters), project: Project = Dep
 
 
 def default_pairs(db: Session, project_id: int) -> list[list[int]]:
-    """The comparisons the static demo serves: the sample pairs by name, else the first two thinkers."""
-    ts = list(db.scalars(select(Thinker).where(Thinker.id.in_(thinker_ids(db, project_id))).order_by(Thinker.id)))
-    by = {t.name.split(",")[0]: t.id for t in ts}
-    pairs = [[by[a], by[b]] for a, b in SAMPLE_PAIRS if a in by and b in by]
-    return pairs or ([[ts[0].id, ts[1].id]] if len(ts) > 1 else [])
+    """The comparisons to suggest and to serve in the static demo: the project's most-cited thinker with the
+    second, then the third with the fourth (mirrors quickPairs in the frontend's ComparePage)."""
+    from ...api import thinkers as list_thinkers
+    from ..projects import Project as P
+
+    ts = sorted(list_thinkers(all=False, project=db.get(P, project_id), db=db), key=lambda t: (-t["events"], t["id"]))
+    return [[ts[i]["id"], ts[i + 1]["id"]] for i in range(0, min(len(ts) - 1, 3), 2)]
 
 
 def static_paths(db: Session, project_id: int) -> list[str]:

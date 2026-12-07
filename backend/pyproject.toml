@@ -1,6 +1,6 @@
 [project]
 name = "canon-research"
-version = "0.2.1"
+version = "0.2.2"
 description = "Canon Research: citation ledgers, citation universes and AI-assisted analysis for deep reading"
 requires-python = ">=3.10"
 dependencies = [

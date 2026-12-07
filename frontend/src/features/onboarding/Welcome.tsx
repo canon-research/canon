@@ -8,9 +8,11 @@ import './onboarding.css';
 
 const ACCEPT = '.pdf,.txt,.md';
 
+/** Open the named thinker (one just uploaded), else the project's most-cited one. */
 async function openFirstThinker(name?: string) {
   const ts = await api.thinkers();
-  const t = (name && ts.find((x) => x.name.toLowerCase().startsWith(name.split(',')[0].trim().toLowerCase()))) || ts[0];
+  const key = name ? name.split(',')[0].trim().toLowerCase() : '';
+  const t = (key && ts.find((x) => x.name.toLowerCase().startsWith(key))) || [...ts].sort((a, b) => b.events - a.events)[0];
   if (t) window.location.hash = `#/thinker/${t.id}/universe`;
 }
 
@@ -41,7 +43,7 @@ export default function Welcome({ onDone }: { onDone: () => void }) {
 
   const sample = async () => {
     setBusy('sample'); setErr(null);
-    try { await api.ingestSample(); onDone(); await openFirstThinker('Thornfield'); } catch (e) { setErr(e); }
+    try { await api.ingestSample(); onDone(); await openFirstThinker(); } catch (e) { setErr(e); }
     setBusy('');
   };
   const upload = async (e: React.FormEvent) => {
@@ -80,7 +82,7 @@ export default function Welcome({ onDone }: { onDone: () => void }) {
         <form className="panel ob-card" onSubmit={upload}>
           <div className="ob-step">2</div>
           <h3>Add an author you study</h3>
-          <label>Author&apos;s name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="Surname, Given name — e.g. Polanyi, Karl" /></label>
+          <label>Author&apos;s name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="Surname, Given name" /></label>
           <div className={'ob-drop' + (drag ? ' on' : '')} onClick={() => input.current?.click()}
             onDragOver={(e) => { e.preventDefault(); setDrag(true); }} onDragLeave={() => setDrag(false)}
             onDrop={(e) => { e.preventDefault(); setDrag(false); addFiles(e.dataTransfer.files); }}>

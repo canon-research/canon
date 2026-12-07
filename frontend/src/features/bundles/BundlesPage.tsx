@@ -150,9 +150,9 @@ function NewBundle({ onCreated, onCancel }: { onCreated: (b: Bundle) => void; on
           <button className="btn sm" disabled={!!busy} onClick={() => make(() => bundlesApi.fromFootnote(f.event_id))}>Build bundle</button></div>))}</div>
       <hr />
       <h3>Or start a manual bundle, or one from a search</h3>
-      <div className="row"><label>Name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Rent and the land market" /></label>
+      <div className="row"><label>Name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="Name this bundle" /></label>
         <button className="btn" disabled={!name.trim() || !!busy} onClick={() => make(() => bundlesApi.create(name))}>Create empty bundle</button></div>
-      <div className="row"><label>Search the held texts<input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="e.g. enclosure" /></label>
+      <div className="row"><label>Search the held texts<input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="A word or phrase" /></label>
         <button className="btn" disabled={!search.trim() || !!busy} onClick={() => make(() => bundlesApi.fromSearch(search))}>Bundle the texts that match</button></div>
       <button className="btn sm" onClick={onCancel}>Cancel</button>
     </div>

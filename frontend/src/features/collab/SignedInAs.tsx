@@ -2,7 +2,7 @@ import { useLoad } from '../ui';
 import { collabApi } from './api';
 import './collab.css';
 
-/** "Signed in as Ada · owner" in multi-user mode; nothing in single-user mode. */
+/** "Signed in as <name> · owner" in multi-user mode; nothing in single-user mode. */
 export default function SignedInAs() {
   const { data } = useLoad(() => collabApi.me(), []);
   if (!data || !data.auth_enabled) return null;

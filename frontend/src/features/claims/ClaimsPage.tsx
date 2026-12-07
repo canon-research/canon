@@ -49,10 +49,10 @@ export default function ClaimsPage({ openReader }: PageProps) {
           {!demo && (
             <form className="panel" onSubmit={submit}>
               <label>The passage (the sentence that quotes or interprets the author)
-                <textarea value={text} onChange={(e) => { setText(e.target.value); setFromImage(false); }} placeholder={'Thornfield argues that “the commodification of land … was a deliberate political project”.[^1]'} />
+                <textarea value={text} onChange={(e) => { setText(e.target.value); setFromImage(false); }} placeholder={'Paste a sentence from a draft or a paper that quotes or paraphrases a held text, with its footnote marker.[^1]'} />
               </label>
               <label>Its footnote
-                <textarea className="short" value={fn} onChange={(e) => setFn(e.target.value)} placeholder={'Ada Thornfield, "Agrarian Origins of the Market Economy," Agrarian Review 3, no. 2 (1978): 43.'} />
+                <textarea className="short" value={fn} onChange={(e) => setFn(e.target.value)} placeholder={'Paste the footnote: author, title, year and page, in any citation style.'} />
               </label>
               <div className="row-inline">
                 <button className="btn primary" disabled={!!busy || (!text.trim() && !fn.trim())}>{busy === 'check' ? 'Checking…' : 'Check the claim'}</button>

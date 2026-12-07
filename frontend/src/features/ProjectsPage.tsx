@@ -79,7 +79,7 @@ export default function ProjectsPage({ query }: PageProps) {
       {creating && !demo && (
         <form className="panel" onSubmit={create}>
           <h3>New project</h3>
-          <label>Name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Brenner and the regulation school" required autoFocus /></label>
+          <label>Name<input value={name} onChange={(e) => setName(e.target.value)} placeholder="Project name" required autoFocus /></label>
           <label>What is it about? (optional)<input value={desc} onChange={(e) => setDesc(e.target.value)} placeholder="The question this project works on" /></label>
           {all && all.length > 0 && (
             <div>

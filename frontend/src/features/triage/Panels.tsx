@@ -36,7 +36,7 @@ export function ResearchPanel({ run, options, onRun }: { run: Run; options: Opti
       {open && (
         <div style={{ marginTop: 10 }}>
           <ErrorNote e={err} />
-          <textarea className="tri-question" rows={2} placeholder="Your research question, for example: How did states use credit to shape land markets?" value={question}
+          <textarea className="tri-question" rows={2} placeholder="Your research question, in a sentence or two" value={question}
             disabled={demo} onChange={(e) => setQuestion(e.target.value)} />
           {!demo && (
             <div className="row-inline" style={{ margin: '8px 0' }}>

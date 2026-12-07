@@ -38,7 +38,7 @@ function CohortList() {
         <form className="panel" onSubmit={create}>
           <h3>New cohort</h3>
           <div className="row" style={{ alignItems: 'flex-end' }}>
-            <label style={{ flex: 3 }}>Phrase<input value={phrase} onChange={(e) => setPhrase(e.target.value)} placeholder="e.g. the fiscal-military state" required /></label>
+            <label style={{ flex: 3 }}>Phrase<input value={phrase} onChange={(e) => setPhrase(e.target.value)} placeholder="A phrase or concept your thinker uses" required /></label>
             <label>Tested against<select value={tid || thinkers[0]?.id} onChange={(e) => setTid(Number(e.target.value))}>
               {thinkers.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}</select></label>
             <label style={{ flex: '0 0 130px' }}>Spending cap (USD)<input type="number" min={0} step={1} value={cap} onChange={(e) => setCap(Number(e.target.value))} /></label>

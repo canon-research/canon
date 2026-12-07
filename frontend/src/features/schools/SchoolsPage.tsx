@@ -80,7 +80,7 @@ function SchoolIndex() {
           <hr />
           <form className="row-inline" onSubmit={create}>
             <b>New school</b>
-            <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Name, e.g. Political Marxism" style={{ width: 280 }} />
+            <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Name of the school" style={{ width: 280 }} />
             <button className="btn primary" disabled={!name.trim() || !!busy}>Create school</button>
             <span className="muted">Add members and parents on its page.</span>
           </form>
@@ -176,7 +176,7 @@ function AiActions({ all, busy, onRun }: { all: SchoolRow[]; busy: boolean; onRu
       <div className="box">
         <h4>Discover school of thought</h4>
         <p>Type a phrase; the people most cited where your texts discuss it become a proposed school.</p>
-        <div className="row-inline"><input value={phrase} onChange={(e) => setPhrase(e.target.value)} placeholder="e.g. moral economy" />
+        <div className="row-inline"><input value={phrase} onChange={(e) => setPhrase(e.target.value)} placeholder="A phrase the school is known for" />
           <button className="btn" disabled={busy || !phrase.trim()} onClick={() => onRun({ action: 'discover', phrase, use_ai: true })}>Discover</button></div>
       </div>
       <div className="box">

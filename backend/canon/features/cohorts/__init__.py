@@ -90,7 +90,7 @@ def list_cohorts(project: Project = Depends(current_project), db: Session = Depe
 def create_cohort(body: CohortIn, project: Project = Depends(current_project), db: Session = Depends(get_db)):
     phrase = body.phrase.strip()
     if not phrase:
-        raise HTTPException(400, "give the cohort a phrase, e.g. \"the fiscal-military state\"")
+        raise HTTPException(400, "give the cohort a phrase or concept to follow")
     if body.cap_usd < 0:
         raise HTTPException(400, "the cap can't be negative")
     require_thinker(db, project, body.thinker_id)

@@ -17,11 +17,13 @@ import { ShareButton } from '../collab';
 
 const pct = (v: number) => `${(v * 100).toFixed(1)}%`;
 
-/** Pairs worth suggesting: the sample thinkers by name, else the first two thinkers. */
+/** Pairs worth suggesting from the project's own thinkers: the most-cited first and second, then third and fourth
+ * (mirrors default_pairs in backend/canon/features/compare). */
 function quickPairs(ts: ThinkerSummary[]): ThinkerSummary[][] {
-  const by = new Map(ts.map((t) => [surname(t.name), t]));
-  const named = [['Thornfield', 'Okafor'], ['Vance', 'Reyes']].filter(([a, b]) => by.has(a) && by.has(b)).map(([a, b]) => [by.get(a)!, by.get(b)!]);
-  return named.length ? named : ts.length > 1 ? [[ts[0], ts[1]]] : [];
+  const s = [...ts].sort((a, b) => (b.events - a.events) || (a.id - b.id));
+  const out: ThinkerSummary[][] = [];
+  for (let i = 0; i + 1 < s.length && out.length < 2; i += 2) out.push([s[i], s[i + 1]]);
+  return out;
 }
 
 function SharedTable({ cmp, names, onPick, picked }: { cmp: Comparison; names: string[]; onPick: (id: number) => void; picked: number | null }) {

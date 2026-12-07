@@ -106,7 +106,7 @@ function SearchTab({ openReader, pending, clear }: { openReader: (t: ReaderTarge
     <div>
       <form className="sem-form" onSubmit={(e) => { e.preventDefault(); go(); }}>
         <input className="big" value={q} onChange={(e) => { setQ(e.target.value); setSlug(''); }}
-          placeholder='Describe an idea: "market dependence of households", "the state as creditor"…' />
+          placeholder='Describe an idea in your own words…' />
         <select value={anchor} onChange={(e) => setAnchor(e.target.value)} title="Blend the query with one thinker's overall voice">
           <option value="">No anchor thinker</option>
           {thinkers.map((t) => <option key={t.id} value={t.id}>…the way {t.name} does</option>)}

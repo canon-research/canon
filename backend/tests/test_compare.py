@@ -146,8 +146,20 @@ def test_static_paths_and_seed(loaded):
     pid = c.get("/api/projects/current").json()["id"]
     with dbmod.SessionLocal() as s:
         paths = compare.static_paths(s, pid)
-    a, b, v, r = (tid(c, n) for n in ("Thornfield", "Okafor", "Vance", "Reyes"))
+        pairs = compare.default_pairs(s, pid)
+    ts = sorted(c.get("/api/thinkers").json(), key=lambda t: (-t["events"], t["id"]))
     q = "min_events=1&top=60&rank=events&self=false"
-    assert f"/compare?thinkers={a},{b}&{q}" in paths and f"/compare?thinkers={v},{r}&{q}" in paths
+    # suggested pairs come from the project's own thinkers by citation count, never from hard-coded names
+    assert pairs == [[ts[0]["id"], ts[1]["id"]], [ts[2]["id"], ts[3]["id"]]]
+    assert f"/compare?thinkers={ts[0]['id']},{ts[1]['id']}&{q}" in paths
     assert sum(p.startswith("/compare/usage") for p in paths) >= 10
     assert all(c.get("/api" + p).status_code == 200 for p in paths)
+
+
+
+def test_semantic_sample_presets_only_with_sample(client):
+    """Example searches written for the sample corpus appear only when the sample is loaded."""
+    slugs = lambda: {p["slug"] for p in client.get("/api/semantic/presets").json()["presets"]}  # noqa: E731
+    assert "credit-as-obligation" not in slugs()
+    client.post("/api/ingest/sample")
+    assert "credit-as-obligation" in slugs()

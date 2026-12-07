@@ -26,9 +26,10 @@ from .textutil import slugify
 
 router = APIRouter(prefix="/api/semantic", tags=["semantic"])
 
-# Preset example searches (clickable suggestions, also the only free-text searches the static demo can answer).
+# Example searches written for the optional sample corpus: offered only when it is loaded in the project (they are
+# also the only free-text searches the static demo can answer). Any other project gets its own top concepts.
 # (slug, query, anchor thinker surname or None, weight). Presets whose anchor is not in the project are skipped.
-EXAMPLES = [
+SAMPLE_EXAMPLES = [
     ("credit-as-obligation", "credit as a moral obligation between lender and borrower", None, 0.0),
     ("rent-and-the-courts", "how courts made rent a calculable claim on land", None, 0.0),
     ("state-fiscal-capacity", "borrowing, taxation and the capacity of the state", None, 0.0),
@@ -45,8 +46,10 @@ def _csv_ints(v: Optional[str]) -> list[int] | None:
 
 def presets(db: Session, project: Project) -> list[dict]:
     names = {t.id: t.name for t in db.scalars(select(Thinker).where(Thinker.id.in_(thinker_ids(db, project.id))))}
+    from ... import sample
+
     out = []
-    for slug, q, who, w in EXAMPLES:
+    for slug, q, who, w in (SAMPLE_EXAMPLES if sample.loaded(db, project.id) else []):
         tid = None
         if who:
             tid = next((i for i, n in names.items() if n.lower().startswith(who.lower())), None)

@@ -97,7 +97,7 @@ function FreeClaim({ hypotheses, openReader, onAdded }: { hypotheses: Hypothesis
     <div className="panel">
       <h3>Test any claim against the corpus</h3>
       <div className="muted small">Paste a claim that is not a hypothesis yet. Canon finds the closest passages in this project&apos;s texts and judges how each one fits. Nothing is saved to a hypothesis until you add it.</div>
-      <textarea rows={2} value={claim} onChange={(e) => setClaim(e.target.value)} placeholder="e.g. Fiscal capacity and credit built the modern state." style={{ margin: '8px 0' }} />
+      <textarea rows={2} value={claim} onChange={(e) => setClaim(e.target.value)} placeholder="State the claim you want to test, in one sentence." style={{ margin: '8px 0' }} />
       <div className="row-inline">
         <button className="btn primary sm" disabled={!!busy || !claim.trim()} onClick={async () => { const r = await run('t', () => hypApi.testClaim(claim)); if (r) setRes(r); }}>{busy ? 'Testing…' : 'Test claim'}</button>
         {res && hypotheses.length > 0 && (
