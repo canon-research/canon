@@ -1,0 +1,71 @@
+[[page 36]]
+
+Historians of finance have a habit of telling the story of credit as though it began with the market and only later acquired a relation to the state. The bill of exchange, the bank and the bond are presented as commercial inventions, and their connection to sovereign power is treated as a later complication. This essay reverses that sequence, and it argues that the long history of finance is better written as a ledger kept by states, in which each entry records a claim on future revenue and each revision records a negotiation over who could make the claim and on what terms. The metaphor is old, but the historical argument it encloses has changed in the last decade, and I want to set out how.
+
+When I began work on the fiscal crises of the Iberian monarchies, I took the coercive capacity of the state to be the decisive source of its credit. Rulers could borrow because they could tax, and their creditors lent against revenues that force and administration would deliver. The argument was developed in the book on credit and coercion, and it drew heavily on Charles Tilly's account of war making, which made the expense of armies the principal driver of fiscal change (Tilly 1990, 60).[^1] Tilly's account remains the foundation of the argument, but I have come to think that it explains the demand for credit more fully than it explains its supply, and that the supply depended on the creditors as much as on the crown.[^2]
+
+Theda Skocpol's argument that states act with interests of their own, and that their capacities shape their relations with dominant classes, is still the most useful premise for this kind of history (Skocpol 1979, 29).[^3] It tells us that the ledger was kept by an actor whose purposes were partly its own. It does not tell us how the ledger was read by the people who lent against it, and it is in this second question that the more recent work on finance has made its contribution.
+
+---
+
+[^1]: Tilly, *Coercion, Capital, and European States, AD 990–1990*, 60.
+[^2]: Tomas Reyes, "Debt, Debasement and Fiscal Capacity," *Economic History Quarterly* 22, no. 3 (2008): 413.
+[^3]: Skocpol, *States and Social Revolutions*, 29.
+
+[[page 37]]
+
+The most important recent contribution is Daniel Okafor's fiscal account of property, which argues that the calculable claims on land and other goods were the product of the registers and taxes that the state maintained (Okafor 2003, 101).[^4] I have relied on that account for the sovereign debts of the early modern period, and I think it is largely right about the forms in which claims became legible. Okafor's later book on the sovereign market takes the argument further, claiming that the limits of exchange were set by the limits of fiscal capacity, and that the creditor's security was always a fiscal product (Okafor 2012, 151).[^5] This is where I part from him. The fiscal capacity of a state explains what a creditor could be promised, but it does not explain the networks through which the promise was traded, priced and renewed. Okafor's argument fails to account for the merchant banks, the bill markets and the correspondence networks that carried the crown's paper across Europe, and these are the institutions in which most of the early modern market in sovereign credit actually took place.
+
+Miriam Vance's account of the moral economy of credit has pushed the other way, and her later work is in some respects closer to my position than her earlier one. In her 2010 article she conceded that her 1993 account had overstated the stability of obligations between lenders and borrowers, and that the enforcement of those obligations was often unequal (Vance 2010, 570).[^6] I welcome the concession, but I do not think it goes far enough. Vance still treats the institutional creditor as an extension of household obligation, and the crown's bankers were not households. Her 2001 chapter argued that credit was embedded in relations of kinship and neighbourhood, and that the embedding gave lending its moral force (Vance 2001, 302).[^7] That account describes the village loan well, but it cannot describe a loan made to a prince by a consortium of foreign merchants, whose obligations were enforced by no community at all.
+
+---
+
+[^4]: Okafor, "The Fiscal Origins of the Land Market," 101.
+[^5]: Daniel Okafor, *The Sovereign Market: Fiscal Capacity and the Limits of Exchange* (Chicago: Alder Press, 2012), 151.
+[^6]: Miriam Vance, "Revisiting the Moral Economy of Credit," *Journal of Economic Sociology Quarterly* 28, no. 4 (2010): 570.
+[^7]: Miriam Vance, "Embedded Credit: Households, Lenders and Obligation," in *Economic Sociology in Transition*, ed. Helen Strand (Chicago: Lantern Academic Press, 2001), 302.
+
+[[page 38]]
+
+Fernand Braudel's account of the merchant's world provides the missing creditors. Braudel showed that the great bankers of the sixteenth and seventeenth centuries organized their lending through networks that spanned several states, and that their decisions about loans to princes were governed by the political risk of each sovereign as much as by the price of bills (Braudel 1982, 230).[^8] The merchant bank was therefore a second ledger, kept alongside the state's, in which the crown's obligations were weighed against the obligations of other sovereigns and of other creditors.
+
+Giovanni Arrighi's analysis of financial expansion makes a similar point at a longer scale. Arrighi argued that the accumulation of capital in successive hegemonic centres depended on financial arrangements that moved claims between states, and that the centres of finance tended to appear where the states that governed them had the most reliable access to revenue (Arrighi 1994, 6).[^9] The pattern is visible in the early modern period, when the financial centres of the Low Countries and the Italian cities were built on the debts of princes. It is also visible in the twentieth century, although the forms of claim have changed.
+
+Karl Polanyi's account of the market as an institution made by political acts provides the premise that connects these two ledgers. Polanyi argued that the claims on which markets depend are created by the state, and that they remain valid only so long as the state can be trusted to honour them (Polanyi 1944, 73).[^10] The sovereign's debt is the clearest case of this dependence, since it is a claim on the future that is only as good as the state's willingness to collect. Max Weber's account of rational administration adds that the records through which the state kept its obligations were themselves a form of power (Weber 1978, 956).[^11]
+
+---
+
+[^8]: Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*, 230.
+[^9]: Arrighi, *The Long Twentieth Century*, 6.
+[^10]: Polanyi, *The Great Transformation*, 73.
+[^11]: Weber, *Economy and Society*, 956.
+
+[[page 39]]
+
+The last point concerns the comparison with the English land market, which Ada Thornfield reconstructed in the agrarian histories of the 1970s and 1980s. Thornfield argued that rent was made calculable through courts, leases and customary recognition, and her later study of the land market emphasized that the transition from custom to calculation was uneven (Thornfield 2004, 140).[^12] Her account offers a useful comparison for the sovereign ledger, since the English landlord and the Iberian crown both needed courts and registers to convert a claim into a market instrument. The difference lies in the claimants. The landlord's claim was held against tenants who could be bound by custom, whereas the crown's claim was held against creditors who could leave the market altogether.
+
+Ernest Gellner's account of the state as an organization that depends on administrative capacity supports the same conclusion (Gellner 1983, 48).[^13] The ledger of finance was kept by administrators, and its entries were credible only where the administration could be sustained. Reinhard Bendix's study of the links between citizenship and political authority adds that the terms of the ledger were negotiated, not imposed (Bendix 1964, 74).[^14] The negotiation is what makes the ledger a historical document rather than a record of mere power.
+
+I end, then, where I began. Finance is a ledger kept by states and read by creditors, and its history is the history of the negotiations that determined what each entry could mean. The market in credit did not precede the state. It was one of the means by which states and their creditors came to agree on what the future owed the present, and the agreement is still being renegotiated.
+
+---
+
+[^12]: Thornfield, *The Price of the Ground: Land and Labour in the Making of Markets*, 140.
+[^13]: Gellner, *Nations and Nationalism*, 48.
+[^14]: Bendix, *Nation-Building and Citizenship*, 74.
+
+References
+
+Arrighi, Giovanni. 1994. *The Long Twentieth Century: Money, Power, and the Origins of Our Times*. London: Verso.
+Bendix, Reinhard. 1964. *Nation-Building and Citizenship: Studies of Our Changing Social Order*. New York: Wiley.
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Gellner, Ernest. 1983. *Nations and Nationalism*. Ithaca: Cornell University Press.
+Okafor, Daniel. 2003. "The Fiscal Origins of the Land Market." In *Fiscal Histories of Europe*, edited by Ruth Ainsley, 99–124. Oxford: Harrow Books.
+Okafor, Daniel. 2012. *The Sovereign Market: Fiscal Capacity and the Limits of Exchange*. Chicago: Alder Press.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Skocpol, Theda. 1979. *States and Social Revolutions*. Cambridge: Cambridge University Press.
+Thornfield, Ada. 2004. *The Price of the Ground: Land and Labour in the Making of Markets*. Oxford: Fenwick Press.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Vance, Miriam. 2001. "Embedded Credit: Households, Lenders and Obligation." In *Economic Sociology in Transition*, edited by Helen Strand. Chicago: Lantern Academic Press.
+Vance, Miriam. 2010. "Revisiting the Moral Economy of Credit." *Journal of Economic Sociology Quarterly* 28, no. 4: 563–90.
+Weber, Max. 1978. *Economy and Society*. Berkeley: University of California Press.

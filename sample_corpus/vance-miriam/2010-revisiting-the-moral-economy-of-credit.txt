@@ -1,0 +1,63 @@
+[[page 563]]
+
+Some fifteen years after I argued that credit is a moral economy, I find that the argument needs to be restated, and in one important respect revised. The earlier account treated the obligations that sustained lending as a stable background to the market, and it presented the enforcement of those obligations as a largely benign process in which households and neighbours held one another to account. The historical record I have gathered since then complicates that picture. Obligations of credit were often sustained by coercion as well as by reciprocity, and the same relations that made lending possible could also be used to transfer land and labour from the indebted to the powerful. This essay sets out the revision and the reasons for it, and it returns to Karl Polanyi's account of the market as an institution to ask what follows for the embedding of credit.
+
+The revision is not a rejection of Polanyi. His claim that the self-regulating market required deliberate political support remains the foundation of the argument, and his account of money as an institution that depends on trust is, if anything, more relevant now than it was in 1993 (Polanyi 1944, 75).[^1] What has changed is my view of the social content of that trust. I had treated it as a form of mutual obligation, and I now think it was often a form of dependence, in which one party held the other's future under a claim that the law and the community were prepared to enforce on the creditor's behalf.[^2][^3]
+
+---
+
+[^1]: Polanyi, *The Great Transformation*, 75.
+[^2]: Miriam Vance, *The Moral Economy of Credit: Embeddedness and Exchange* (New Haven: Meridian Press, 1993), 104.
+[^3]: Ibid., 106.
+
+[[page 564]]
+
+The evidence for the revision comes largely from the same kinds of court and estate records on which the earlier studies rested, but read in a different way. Ada Thornfield's long reconstruction of rent and the land market showed that the calculable claim was built through the courts, and her later study of ground rent emphasized that the transition from custom to calculation was uneven (Thornfield 1997, 88).[^4] Her 2004 book pressed the point further, arguing that the courts recognized a lender's claim on the land long before they recognized the customary claims of a tenant, and that this asymmetry shaped the credit relations of the village as much as any moral settlement between neighbours (Thornfield 2004, 140).[^5] I take this to be a decisive correction to my own account. The moral economy of credit was not a neutral space of obligation; it was a space in which the rules of enforcement favoured some parties over others.
+
+The revision also draws on Viviana Zelizer's account of earmarking, which I had read in 1994 as a refinement of the embedding argument. Zelizer showed that households assign money to specific obligations and relations, and that these assignments are sustained by social recognition (Zelizer 1994, 14).[^6] The notion now appears to me to cut both ways. The earmarking of a loan is a form of recognition that can protect a debtor, but it can also fix a debtor's future income to the lender's demands, and the same recognition that sustains the obligation can make its breach look like a personal failing rather than a structural condition.[^7]
+
+---
+
+[^4]: Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration," in *Markets Before Modernity*, ed. J. Hallam (Leeds: Northgate Press, 1997), 88.
+[^5]: Ada Thornfield, *The Price of the Ground: Land and Labour in the Making of Markets* (Oxford: Fenwick Press, 2004), 140.
+[^6]: Zelizer, *The Social Meaning of Money*, 14.
+[^7]: Ibid., 22.
+
+[[page 565]]
+
+Daniel Okafor's fiscal account of the land market has become more persuasive to me on this point, though not in the form he gave it. In a chapter on the fiscal origins of the land market, Okafor argued that tax and registration created the calculable claims on which later credit depended, and that the lender's security was therefore a fiscal product (Okafor 2003, 101).[^8] I now think that for the later period this is largely right, since the registers that tax officials kept became the evidence on which courts relied when a debt was disputed. Against that view I still hold that Okafor's argument fails to account for the credit relations that preceded the registers. The earlier loans were secured by reputation and kinship, and Okafor's emphasis on the state does not explain why those forms of security were sustained for generations before any register existed.[^9]
+
+The disagreement with Okafor therefore becomes a question about periodization rather than about the state as such. If the fiscal origins of the claim belong to the later period, then the moral economy of the earlier credit relations must be explained on its own terms, and I doubt that a fiscal theory can supply those terms. Okafor's 1991 article had argued for a more general explanation, and the chapter of 2003 narrows it, which is an admission that the general claim does not hold across the whole history of credit.[^10]
+
+---
+
+[^8]: Daniel Okafor, "The Fiscal Origins of the Land Market," in *Fiscal Histories of Europe*, ed. Ruth Ainsley (Oxford: Harrow Books, 2003), 101.
+[^9]: Okafor, "The Fiscal Origins of the Land Market," 109.
+[^10]: Daniel Okafor, "State Making and Market Institutions: Fiscal Capacity and the Land Claim," *Comparative Fiscal History* 4, no. 2 (1991): 206.
+
+[[page 566]]
+
+The revision has a wider implication for the relation between credit and the state. Charles Tilly's account of war making showed that the expansion of state finance created new instruments of credit, and that rulers borrowed against the revenues of their subjects in order to fight (Tilly 1990, 105).[^11] I had accepted that account but treated the private credit relations of households as a separate domain. The evidence now suggests that the two domains were tied together, since the debts that states contracted were often sold on to private lenders, and the private lender's claim on a household could be enforced through the state's courts.
+
+Giovanni Arrighi's analysis of financial expansion gives the broader frame. Arrighi argued that the accumulation of capital in successive hegemonic centres depended on financial arrangements that transferred claims from declining to rising powers (Arrighi 1994, 6).[^12] The local credit relations described in my earlier work can now be read as the lower levels of those arrangements, where claims on households were gathered into the instruments that the centre traded. Fernand Braudel's distinction between the slow circulation of goods and the faster exchanges of the market suggests that credit moved between these levels in ways that the embedding argument alone cannot describe (Braudel 1982, 455).[^13]
+
+I conclude that the moral economy of credit is real but not benign. Obligations between lenders and borrowers were sustained by reciprocity and by recognition, and they were also sustained by the unequal enforcement of claims. A sociology of credit must hold both of these facts together, and the embedding of the market in social relations must be understood as a field of contest rather than as a settled order.
+
+---
+
+[^11]: Tilly, *Coercion, Capital, and European States, AD 990–1990*, 105.
+[^12]: Arrighi, *The Long Twentieth Century*, 6.
+[^13]: Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*, 455.
+
+References
+
+Arrighi, Giovanni. 1994. *The Long Twentieth Century: Money, Power, and the Origins of Our Times*. London: Verso.
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Okafor, Daniel. 1991. "State Making and Market Institutions: Fiscal Capacity and the Land Claim." *Comparative Fiscal History* 4, no. 2: 201–34.
+Okafor, Daniel. 2003. "The Fiscal Origins of the Land Market." In *Fiscal Histories of Europe*, edited by Ruth Ainsley, 99–124. Oxford: Harrow Books.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Thornfield, Ada. 1997. "Ground Rent and the Long Transition: A Reconsideration." In *Markets Before Modernity*, edited by J. Hallam, 85–112. Leeds: Northgate Press.
+Thornfield, Ada. 2004. *The Price of the Ground: Land and Labour in the Making of Markets*. Oxford: Fenwick Press.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Vance, Miriam. 1993. *The Moral Economy of Credit: Embeddedness and Exchange*. New Haven: Meridian Press.
+Zelizer, Viviana. 1994. *The Social Meaning of Money*. New York: Basic Books.

@@ -1,0 +1,53 @@
+[[page 203]]
+
+This chapter returns to ground rent, but it now asks a different question. Earlier accounts of the transition from feudal to commercial agriculture treated rent as a local phenomenon, a problem of manors, leases and courts. The longer history of capital suggests that rent also has a place in the financial and political circuits that connect one region to another. Giovanni Arrighi's (1994) cyclical account of accumulation makes this connection explicit, since his periods of material expansion are followed by periods in which the returns to money capital exceed those of production.[^1] Rent, in this scheme, is one of the forms in which a claim on the future is converted into present income.
+
+The move from the manor to the financial circuit is not, however, a simple extension of scale. The rent that a landlord collected in the sixteenth century rested on a particular arrangement of legal powers, and the rent that a modern financier collects rests on a different arrangement. What links the two is the capacity to make a claim on a surplus stick, and it is this capacity that the rest of the chapter examines.[^2]
+
+---
+
+[^1]: Giovanni Arrighi, *The Long Twentieth Century: Money, Power, and the Origins of Our Times* (London: Verso, 1994), 6.
+[^2]: Ibid., 9.
+
+[[page 204]]
+
+Marx's notes on the forms that precede capitalist production are a useful starting point. In the *Grundrisse* he suggested that the historical forms of landed property were not simply stages on a single road but distinct arrangements in which the relation between the community and the soil took different shapes.[^3] His point was that the separation of the producer from the land could not be read off from the existence of a market, since the market itself presupposed a particular organization of property. The argument is suggestive rather than complete, and it has been read in several incompatible ways.
+
+Charles Tilly's (1990) account of state formation supplies one of the missing links. Tilly argued that the extraction of resources from rural populations was the basic activity of the early modern state, and that the means of extraction (taxes, tithes, conscription and the sale of offices) shaped the subsequent development of property rights (Tilly 1990, 22).[^4] Rent and taxation were in this sense two faces of the same process: each was a claim on the surplus of the land, and each depended on the capacity of an authority to enforce it.
+
+Weber's typology of the legitimate orders of domination points in the same direction. He insisted that the rational organization of economic life depended on a prior monopoly of coercion, and that the calculable claims of the market were guaranteed by an apparatus that was not itself a market (Weber 1922, 213). The land market was therefore a product of the same political apparatus that collected the land tax, and the two could not be understood separately.
+
+---
+
+[^3]: Karl Marx, *Grundrisse der Kritik der politischen Ökonomie* (Moscow: Marx-Engels Institute, 1939–41), 471.
+[^4]: Charles Tilly, *Coercion, Capital, and European States, AD 990–1990* (Cambridge, MA: Blackwell, 1990), 22.
+
+[[page 205]]
+
+Douglass North and Robert Thomas argued that the rise of the western world could be explained through the definition and enforcement of property rights, which lowered the costs of transacting and encouraged investment in productive activity (North and Thomas 1973, 8).[^5] Their account is powerful, but it tends to treat the definition of rights as a neutral response to efficiency. The history of ground rent suggests that the definition of rights was contested, and that the outcome depended on the balance of forces that the rights themselves were meant to stabilize.
+
+Garrett Hardin's essay on the commons presents a rather different version of the same problem. Hardin argued that open access to a shared resource leads to its over-exploitation, and that the only remedy is private ownership or state regulation (Hardin 1968, 1244).[^6] The argument has been influential, and it has also been much criticized. Elinor Ostrom's study of commons governance showed that communities could sustain shared resources through rules of their own making, and that the conditions for doing so were specific and historically variable (Ostrom 1990, 90).[^7]
+
+The implication for the history of rent is considerable. If commons could be governed without either private ownership or the state, then the enclosure of commons was not the only route to a market in land. It was one route among several, and the choice between them was itself an outcome of political struggle. This is the point that the earlier study of enclosure was meant to establish, and it is the point that the present chapter seeks to extend.[^8]
+
+---
+
+[^5]: Douglass C. North and Robert Paul Thomas, *The Rise of the Western World: A New Economic History* (Cambridge: Cambridge University Press, 1973), 8.
+[^6]: Garrett Hardin, "The Tragedy of the Commons," *Science* 162 (1968): 1244.
+[^7]: Elinor Ostrom, *Governing the Commons: The Evolution of Institutions for Collective Action* (Cambridge: Cambridge University Press, 1990), 90.
+[^8]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 52.
+
+[[page 206]]
+
+Ellen Meiksins Wood's (1991) argument is that capitalism is distinctive in making market imperatives universal, so that producers must sell and buy in order to reproduce themselves. In her account the origins of this condition lie in the agrarian separation of producers from the land, and the consequences of that separation are visible in the compulsion to compete that governs modern production (Wood 1991, 14; Thornfield 1986, 118).[^9] The argument is a strong one, and it fits the history of rent well, although the chapter has tried to show that the separation was enforced through a sequence of legal and fiscal acts rather than through any single economic mechanism.
+
+Smith's famous description of an unseen hand that promotes ends no part of the agent's intention is often cited as the foundation of market order.[^10] It is worth noticing, however, that Smith's own examples of market coordination were drawn from the regulated trades and the landed interest of his day. The hand was unseen, but the structures within which it operated were visible enough, and the historian's task is to recover them.
+
+Polanyi's (1944) account of the self-regulating market gives this recovery its political meaning. The market, on his view, was never simply a field of exchange; it was an institution that required continuous political support, and the land market was among the institutions that required the most (Polanyi 1944, 73).[^11] The chapter concludes that the long transition is best understood as a history of the making and defence of rent, and that the claims it generated continue to shape the financial circuits of the present.[^12]
+
+---
+
+[^9]: Ellen Meiksins Wood, *The Pristine Culture of Capitalism: A Historical Essay on Old Regimes and Modern States* (London: Verso, 1991), 14.
+[^10]: Smith, *Wealth of Nations*, bk. 4, ch. 2.
+[^11]: Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 73.
+[^12]: Ibid., 76.

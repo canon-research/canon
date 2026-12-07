@@ -1,0 +1,38 @@
+# docker compose up        Canon at http://localhost:8000, data kept in the canon-data volume. Nothing else to set up.
+#
+# Optional extras, off by default (profiles):
+#   docker compose --profile postgres up -d db     a local PostgreSQL, then run the app with
+#                                                  DATABASE_URL=postgresql+psycopg://canon:canon@db:5432/canon (needs the postgres extra)
+#   docker compose --profile grobid up -d grobid   PDF parser, then set GROBID_URL=http://grobid:8070 on the app
+services:
+  canon:
+    build: .
+    ports: ["8000:8000"]
+    volumes: [canon-data:/data]
+    environment:
+      # Optional: ANTHROPIC_API_KEY, CANON_CONTACT_EMAIL, CANON_OFFLINE=1, CANON_DEMO=1 ...
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      CANON_CONTACT_EMAIL: ${CANON_CONTACT_EMAIL:-}
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: canon
+      POSTGRES_PASSWORD: canon
+      POSTGRES_DB: canon
+    ports: ["5432:5432"]
+    volumes: [canon-pg:/var/lib/postgresql/data]
+
+  # The -crf image is ~500 MB and CPU only; use grobid/grobid:0.9.1-full for the deep-learning models (~8 GB).
+  grobid:
+    image: grobid/grobid:0.9.1-crf
+    profiles: ["grobid"]
+    init: true
+    ulimits:
+      core: 0
+    ports: ["8070:8070"]
+volumes:
+  canon-data:
+  canon-pg:

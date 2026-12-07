@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd frontend && npm ci",
+  "buildCommand": "cd frontend && npm run build && cd .. && python backend/scripts/build_demo_db.py",
+  "functions": {
+    "api/index.py": {
+      "excludeFiles": "{frontend/node_modules/**,frontend/src/**,backend/tests/**,docs/**,.github/**}"
+    }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
+}

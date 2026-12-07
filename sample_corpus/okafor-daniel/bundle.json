@@ -1,0 +1,10 @@
+{
+  "thinker": "Okafor, Daniel",
+  "fictional": true,
+  "works": [
+    {"file": "1991-state-making-and-markets.txt", "title": "State Making and Market Institutions: Fiscal Capacity and the Land Claim", "year": 1991, "kind": "article"},
+    {"file": "2003-fiscal-origins.txt", "title": "The Fiscal Origins of the Land Market", "year": 2003, "kind": "chapter"},
+    {"file": "2012-sovereign-market.txt", "title": "The Sovereign Market: Fiscal Capacity and the Limits of Exchange (excerpt)", "year": 2012, "kind": "book"},
+    {"file": "2021-interview.txt", "title": "Interview on State Formation, Credibility and Markets", "year": 2021, "kind": "interview"}
+  ]
+}

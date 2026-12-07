@@ -1,0 +1,10 @@
+{
+  "thinker": "Reyes, Tomas",
+  "fictional": true,
+  "works": [
+    {"file": "1988-fiscal-crisis-and-the-early-modern-state.txt", "title": "Fiscal Crisis and the Making of the Early Modern State", "year": 1988, "kind": "article"},
+    {"file": "1999-credit-coercion-and-the-state.txt", "title": "Credit, Coercion and the State: Finance in the Making of Modern Europe (excerpt)", "year": 1999, "kind": "book"},
+    {"file": "2008-debt-debasement-and-fiscal-capacity.txt", "title": "Debt, Debasement and Fiscal Capacity", "year": 2008, "kind": "article"},
+    {"file": "2017-the-long-ledger.txt", "title": "The Long Ledger: Finance and the State in Historical Perspective", "year": 2017, "kind": "magazine"}
+  ]
+}

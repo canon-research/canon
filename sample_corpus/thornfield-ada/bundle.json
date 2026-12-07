@@ -1,0 +1,12 @@
+{
+  "thinker": "Thornfield, Ada",
+  "fictional": true,
+  "works": [
+    {"file": "1978-agrarian-origins.txt", "title": "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate", "year": 1978, "kind": "article"},
+    {"file": "1986-enclosure-and-rent.txt", "title": "Enclosure, Rent and the Politics of the Land Market", "year": 1986, "kind": "article"},
+    {"file": "1997-rent-and-the-long-transition.txt", "title": "Ground Rent and the Long Transition: A Reconsideration", "year": 1997, "kind": "chapter"},
+    {"file": "2004-the-price-of-the-ground.txt", "title": "The Price of the Ground: Land and Labour in the Making of Markets (excerpt)", "year": 2004, "kind": "book"},
+    {"file": "2012-the-ground-beneath-the-price.txt", "title": "The Ground Beneath the Price", "year": 2012, "kind": "magazine"},
+    {"file": "2019-interview.txt", "title": "Interview on Agrarian Capitalism and Rent", "year": 2019, "kind": "interview"}
+  ]
+}

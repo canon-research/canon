@@ -1,0 +1,49 @@
+[[page 77]]
+
+The fiscal origins of the modern state have been studied for so long that their main outlines have become almost invisible. Historians know that rulers needed money, that money required institutions for its collection, and that those institutions eventually came to be regarded as the normal functions of government. What is less well understood is how the demand for revenue shaped the boundary between the public and private spheres of property, and why that boundary took the form it did in some polities and not in others. This chapter returns to the question through the comparative study of rent, tax and the legal definition of ownership.
+
+Theda Skocpol's account of social revolutions emphasized the capacity of states to resist pressure from below and above, and it showed how the fiscal and military weakness of a regime could invite revolt (Skocpol 1979, 29).[^1] Her argument concerns revolutions rather than the everyday government of property, but it draws attention to a problem that the chapter pursues: a state whose revenues depend on the land must decide, in every generation, which claims on the land it will recognize. Thornfield (1978) reconstructed the English countryside as a place where those decisions were made locally, through courts and leases, and her account provides a useful starting point for a comparison that extends beyond England.[^2]
+
+---
+
+[^1]: Theda Skocpol, *States and Social Revolutions: A Comparative Analysis of France, Russia and China* (Cambridge: Cambridge University Press, 1979), 29.
+[^2]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 52.
+
+[[page 78]]
+
+Reinhard Bendix's study of nation-building and citizenship showed that the extension of political rights often followed the extension of administrative reach, rather than preceding it (Bendix 1964, 5).[^3] The sequence matters for the argument of this chapter. If the state's claims on rent were made calculable before the claims of citizens were recognized, then the market in land would appear as a product of administration rather than of popular demand. The historical evidence is mixed, but the sequence is worth testing against the records of the rural courts.
+
+Ernest Gellner's theory of nationalism placed the emergence of standardized administration at the centre of modern political life.[^4] Gellner argued that industrial society required a common language, a common education and a common legal order, and that these in turn made possible a national market in which goods, labour and land could be exchanged on uniform terms.[^5] The argument is primarily about industrial society, but its implications for agrarian property are considerable, since a uniform legal order is precisely what the land market required.
+
+---
+
+[^3]: Reinhard Bendix, *Nation-Building and Citizenship: Studies of Our Changing Social Order* (New York: Wiley, 1964), 5.
+[^4]: Ernest Gellner, *Nations and Nationalism* (Oxford: Blackwell, 1983), 1.
+[^5]: Ibid., 7.
+
+[[page 79]]
+
+Charles Tilly's analysis of coercion and capital remains the most systematic statement of the link between war, taxation and the forms of property. Tilly argued that the states of early modern Europe extracted resources in order to wage war, and that the means of extraction shaped the institutions that later governed the market (Tilly 1990, 22).[^6] The chapter adopts this argument but insists that the means of extraction were themselves contested in ways that Tilly's model does not always capture. Rent was a form of extraction that depended on the recognition of private claims, and it was therefore not simply a tax that the state could levy at will.
+
+Thornfield's later work on the land market makes this point with precision. She argued that the land market was constituted through specific acts of law and administration, and that the claims it made calculable were the product of political bargaining rather than of a natural scarcity (Thornfield 1986, 118).[^7] Her account of the long transition extends the argument by showing that rent could become the object of a wider financial circuit, and that the claims on land could be detached from the people who worked it (Thornfield 1997, 206).[^8]
+
+Norbert Elias's account of the court society, though it concerns a different period, offers a further insight into the fiscal basis of conduct. Elias showed how the discipline of the courtier, with its calculation of advantage and restraint of passion, was closely connected to the need of rulers for predictable revenue, and the habits of mind that arose at court gradually passed into the administrative and commercial life of the wider society. The land market was one of the places where those habits were most visible.
+
+---
+
+[^6]: Charles Tilly, *Coercion, Capital, and European States, AD 990–1990* (Cambridge, MA: Blackwell, 1990), 22.
+[^7]: Ada Thornfield, "Enclosure, Rent and the Politics of the Land Market," *Agrarian Review* 9, no. 1 (1986): 118.
+[^8]: Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration" (chapter, 1997), 206.
+
+[[page 80]]
+
+Hendrik Spruyt's study of the sovereign state and its competitors treats the emergence of the territorial state as a choice among alternative forms of political organization.[^9] Spruyt argued that the territorial state prevailed over the city-league and the empire because it offered a more effective means of extracting resources and enforcing claims, and that its success was not a foregone conclusion. The argument suggests that the land market, too, was one of the outcomes of a contest between forms of rule, and that its institutions were selected rather than simply inherited.
+
+Adam Smith's discussion of taxation in the *Wealth of Nations* recognized the link between revenue and the legitimacy of claims on property. Smith argued that taxes on land and rent should be levied in proportion to the value of the land, and that the state's demand for revenue would shape the rules of property in ways that its ministers did not always foresee (Smith 1776: 710).[^10] His account is an early statement of the problem that this chapter addresses: the fiscal needs of the state and the claims of the landowner are never fully separable.
+
+The conclusion is that the origins of the land market, and of the wider market economy, cannot be understood apart from the fiscal organization of the states that governed them. Rent was the point at which fiscal demand and private property met, and the institutions that resolved their meeting were the product of political conflict. A comparative history of the modern state must therefore begin where Weber began, with the claim that the calculable order of the economy rests on an apparatus of rule (Weber 1922, 1047).
+
+---
+
+[^9]: Hendrik Spruyt, *The Sovereign State and Its Competitors: An Analysis of Systems Change* (Princeton: Princeton University Press, 1994), 84.
+[^10]: Smith, *Wealth of Nations*, bk. 5, ch. 2.

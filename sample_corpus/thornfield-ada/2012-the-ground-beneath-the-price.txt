@@ -1,0 +1,35 @@
+[[page 24]]
+
+Every few decades someone announces that the land question has been settled, and every few decades it returns in a new form. In the years after the Second World War it was the agrarian question of the Marxist historians; in the 1970s it was the world-system, with its core and periphery and its second serfdom in the east; now it is the price of farmland in a market where most of the buyers have never worked a field. The continuity is less obvious than the changes, but it is real. Each of these debates asks who has the right to the produce of the soil, and by what authority that right is recognized.
+
+The magazine's readers will know the outline of the classical story. Adam Smith described rent as the price paid for the use of land, and he noted that landlords were in the habit of claiming a share of produce they had done nothing to create.[^1] Karl Marx took the observation further, arguing that rent was a form of surplus value and that the transition from feudal dues to money rents was a transition in the social relations of production.[^2] Karl Polanyi then argued that the commodification of land was not a natural event but a political project, one that required the state, the courts and a great deal of coercion to bring about.[^3] Each of these accounts still has something to say about a housing market or a farmland index, although none of them was written with those instruments in mind.
+
+What has changed is the scale and the mechanism. In the early modern countryside the price of land was negotiated between lords and tenants, under the eye of local courts and in the presence of customs that everyone understood. In the present it is set by investors who may never visit the land at all, by financial instruments that bundle its rents into tradable claims, and by public policies that treat the ownership of land as a store of value. Giovanni Arrighi's account of the long twentieth century is useful here, because it shows how the accumulation of money capital can come to dominate the production of goods, and how rent can be the form in which that domination is most visible (Arrighi 1994, 6).[^4]
+
+[[page 25]]
+
+Consider the case of farmland. Across much of the developed world the price of agricultural land has risen faster than the incomes of the farmers who work it, and in several regions the largest owners are now institutional investors rather than families. The usual explanation is that land is scarce and that its productive returns are stable. That explanation is not wrong, but it leaves out the institutions that make the stability possible. A stable return depends on enforceable contracts, on a legal regime that protects the owner's claim, and on a fiscal system that does not tax the rent away. These are the conditions that Max Weber described as the basis of a calculable order, and their history is a history of political choices (Weber 1922, 213).[^5]
+
+Michael Mann's distinction between despotic and infrastructural power is helpful for seeing how these choices are made. Mann argued that the modern state's influence over economic life depends less on its capacity to command than on its capacity to penetrate society and coordinate action across it (Mann 1986, 1: 12).[^6] A land registry, a cadastre and a mortgage law are examples of infrastructural power, and they are also the means by which the market in land becomes legible to investors. The state that builds such institutions is not neutral; it decides whose claims will be recognized and whose will be extinguished.
+
+There is a temptation, when writing about these matters, to treat the price of land as an expression of demand and to regard the institutions as background. The historical record suggests the reverse. The price of land has always been an outcome of institutions, and it has been fiercely contested whenever those institutions were changed. The tenants of the sixteenth century understood this, and so did the cottagers who resisted the enclosure of common land. Their claims were not sentimental. They were claims about the proper relation between the people who worked the land and the people who claimed its produce.
+
+[[page 26]]
+
+Ellen Meiksins Wood's argument about the origins of capitalism is relevant here, because it insists that the market imperative is not a natural feature of human exchange but a specific social compulsion. Wood showed that the capitalist economy is distinctive in making producers dependent on the market for their subsistence, and that the origin of this dependence lies in the agrarian separation of producers from the land (Wood 1999, 58).[^7] The rent-seeking of the present, in her account, is the continuation of that separation by other means.
+
+Kenneth Pomeranz's comparative history of Europe and China offers a complementary point. Pomeranz argued that the decisive advantage of north-western Europe lay in its access to new land and to coal, which allowed its agriculture to be transformed without the constant pressure on resources that characterized the Yangtze delta (Pomeranz 2000, 65).[^8] If that is right, then the price of land has always depended on the availability of land itself, and the institutions that govern it have been shaped by scarcity as much as by law.
+
+I have written elsewhere that rent is the analytical hinge of the transition debate, and I still think that is so.[^9] What the present market adds is a reminder that the hinge can be moved. Rent can be made more or less visible, more or less contestable and more or less concentrated, and the decisions that determine these qualities are political. The debate about the price of the ground is therefore not finished, and it will not be finished by the market alone.
+
+Notes
+
+1. Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations* (London: Strahan and Cadell, 1776), 1: 11.
+2. Karl Marx, *Capital*, vol. 1 (Hamburg: Otto Meissner, 1867), 873.
+3. Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 57.
+4. Giovanni Arrighi, *The Long Twentieth Century: Money, Power, and the Origins of Our Times* (London: Verso, 1994), 6.
+5. Max Weber, *Wirtschaft und Gesellschaft* (Tübingen: J. C. B. Mohr, 1922), 213.
+6. Michael Mann, *The Sources of Social Power*, vol. 1 (Cambridge: Cambridge University Press, 1986), 12.
+7. Ellen Meiksins Wood, *The Origin of Capitalism: A Longer View* (London: Verso, 1999), 58.
+8. Kenneth Pomeranz, *The Great Divergence: China, Europe, and the Making of the Modern World Economy* (Princeton: Princeton University Press, 2000), 65.
+9. Ada Thornfield, *The Price of the Ground: Land and Labour in the Making of Markets* (2004), 91.

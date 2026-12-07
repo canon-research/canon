@@ -1,0 +1,42 @@
+.chiprow .rowlabel.tri-lab { width: 110px; flex: none; }
+.tri-ent .x { background: none; border: 0; color: var(--muted); cursor: pointer; padding: 0 2px; }
+.tri-picker { background: var(--panel2); }
+.tri-pick-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 4px; margin-top: 8px; max-height: 220px; overflow: auto; }
+.tri-pick { text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+.tri-pick:hover:not(:disabled) { border-color: var(--accent); } .tri-pick:disabled { opacity: .45; cursor: default; }
+.tri-strip { display: flex; flex-direction: column; gap: 8px; }
+.tri-big { font-size: 26px; font-weight: 600; color: var(--strong); } .tri-big span { font-size: 12.5px; font-weight: 400; color: var(--muted); margin-left: 8px; }
+.tri-big.sm { font-size: 20px; }
+.tri-cells { display: flex; flex-wrap: wrap; gap: 6px; }
+.tri-cell { display: inline-flex; flex-direction: column; border: 1px solid; border-radius: 6px; padding: 2px 10px; line-height: 1.3; }
+.tri-controls { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.tri-controls label { display: flex; gap: 6px; align-items: center; margin: 0; }
+.tri-views { margin: 0; border: 0; } .tri-views a { cursor: pointer; }
+.tri-table td, .tri-table th { vertical-align: middle; }
+.tri-title { max-width: 440px; font-weight: 500; color: var(--strong); }
+.tri-dist { display: inline-flex; align-items: center; gap: 8px; }
+.tri-stack { display: inline-flex; width: 110px; height: 10px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.tri-stack i { display: block; height: 100%; } .tri-nums { white-space: nowrap; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tri-minw { display: inline-block; min-width: 20px; text-align: center; border-radius: 4px; padding: 0 4px; background: var(--line); }
+.tri-minw.m1 { background: rgba(224,176,74,.22); } .tri-minw.m2 { background: rgba(95,191,127,.22); } .tri-minw.m3, .tri-minw.m4 { background: rgba(95,191,127,.45); }
+.tri-expanded > td { background: var(--panel); padding: 10px 14px; cursor: default; }
+.tri-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; margin-top: 8px; }
+.tri-card { background: var(--panel2); border: 1px solid var(--line); border-top: 3px solid; border-radius: 6px; padding: 8px 10px; }
+.tri-work { padding-left: 10px; text-indent: -10px; margin-left: 10px; }
+.tri-rel { color: var(--green); border-color: rgba(95,191,127,.5); margin-left: 6px; }
+.tri-hist { display: grid; gap: 4px; max-width: 560px; margin-bottom: 8px; }
+.tri-hbar { display: flex; align-items: center; gap: 10px; background: none; border: 1px solid transparent; border-radius: 5px; cursor: pointer; padding: 1px 6px; text-align: left; }
+.tri-hbar.on, .tri-hbar:hover { border-color: var(--line2); background: var(--panel); }
+.tri-hbar .lab { width: 40px; color: var(--muted); } .tri-hbar .cnt { width: 70px; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tri-hfill { flex: 1; height: 10px; background: var(--line); border-radius: 3px; overflow: hidden; } .tri-hfill i { display: block; height: 100%; background: var(--accent); }
+.tri-group td { background: var(--panel2); color: var(--strong); font-weight: 600; cursor: default; }
+.tri-matrix th { border-bottom-width: 3px; } .tri-heat { text-align: center !important; min-width: 70px; }
+.tri-author-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2px 12px; margin-top: 6px; }
+.tri-author { background: none; border: 0; text-align: left; cursor: pointer; padding: 1px 0; } .tri-author:hover { color: var(--strong); }
+.tri-author .bar { width: 40px; margin-right: 6px; }
+.tri-question { width: 100%; background: var(--panel); border: 1px solid var(--line2); border-radius: 6px; padding: 6px 8px; color: var(--text); font: inherit; resize: vertical; }
+.tri-item { display: flex; gap: 10px; align-items: baseline; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.tri-watch { padding: 5px 0; border-bottom: 1px solid var(--line); }
+.tri-harvest { display: inline-flex; gap: 4px; align-items: center; } .tri-harvest input { width: 190px; }
+.tri-cov { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+.lnk { color: var(--accent); text-decoration: underline; }

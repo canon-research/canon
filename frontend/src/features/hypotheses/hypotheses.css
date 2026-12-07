@@ -1,0 +1,22 @@
+.hy-pill { display: inline-block; font-size: 11px; font-weight: 600; padding: 0 8px; border-radius: 10px; border: 1px solid var(--line2); color: var(--muted); text-transform: capitalize; }
+.hy-pill.supported, .hy-pill.support { color: var(--green); border-color: rgba(95,191,127,.5); background: rgba(95,191,127,.1); }
+.hy-pill.weakened, .hy-pill.weaken { color: var(--amber); border-color: rgba(224,176,74,.5); background: rgba(224,176,74,.1); }
+.hy-pill.rejected, .hy-pill.contradict { color: var(--red); border-color: rgba(224,108,108,.5); background: rgba(224,108,108,.1); }
+.hy-pill.open { color: var(--accent); border-color: rgba(110,168,254,.45); }
+.hy-conf { display: inline-flex; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+.hy-conf .bar { width: 60px; }
+.hy-counts { display: inline-flex; gap: 8px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.hy-counts .g { color: var(--green); } .hy-counts .a { color: var(--amber); } .hy-counts .r { color: var(--red); } .hy-counts .m { color: var(--muted); }
+.hy-detail { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 18px; align-items: start; }
+@media (max-width: 1100px) { .hy-detail { grid-template-columns: 1fr; } }
+.hy-statement { min-height: 90px; resize: vertical; font-size: 14px; line-height: 1.5; }
+.hy-ev { border-left: 3px solid var(--line2); padding: 4px 10px; margin: 8px 0; }
+.hy-ev.support { border-color: var(--green); } .hy-ev.weaken { border-color: var(--amber); } .hy-ev.contradict { border-color: var(--red); }
+.hy-ev .q { color: var(--text); } .hy-ev .src { color: var(--muted); font-size: 12px; }
+.hy-hist { border-left: 2px solid var(--line2); margin-left: 6px; padding-left: 12px; }
+.hy-hist > div { margin-bottom: 10px; position: relative; }
+.hy-hist > div::before { content: ''; position: absolute; left: -17px; top: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.hy-passage { border: 1px solid var(--line); border-radius: 7px; padding: 8px 10px; margin: 8px 0; background: var(--panel2); }
+.hy-passage.support { border-left: 3px solid var(--green); } .hy-passage.weaken { border-left: 3px solid var(--amber); } .hy-passage.contradict { border-left: 3px solid var(--red); }
+.hy-summary { border: 1px solid var(--line2); border-radius: 7px; padding: 8px 12px; margin: 8px 0; background: var(--bg); }
+.hy-range { width: 160px; }

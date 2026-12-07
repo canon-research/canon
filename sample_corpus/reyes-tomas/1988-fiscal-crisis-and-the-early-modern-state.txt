@@ -1,0 +1,66 @@
+[[page 33]]
+
+The fiscal history of the early modern state has usually been written as a history of crises. Monarchies that could not pay their soldiers, cities that could not service their debts, and assemblies that refused new taxes are the familiar material from which accounts of state making have been assembled. This article takes a different starting point. It argues that the recurrent fiscal crises of the sixteenth and seventeenth centuries were not interruptions in the making of the state but the principal mechanism through which its institutions of credit were formed, and that the crises can be understood only by relating the borrowing of the crown to the coercive capacity it was trying to finance.
+
+The argument begins from the analysis of war making that Charles Tilly developed for European states. Tilly showed that the great expansion of state institutions in the early modern period followed from the competition for territory and the need to pay for armies, and that the extraction of revenue was the means by which rulers converted coercion into power (Tilly 1975, 42).[^1] The argument is persuasive for the mobilization of resources, but it says less about the instruments by which resources were advanced before they were collected. Borrowing was the means by which a ruler commanded future taxes in the present, and it is the institutional history of that borrowing that this article sets out.
+
+Theda Skocpol's comparative study of revolution offers a related caution. Skocpol treated the state as an organization with interests of its own, whose capacity to act depended on its fiscal and military resources and on its relations with the dominant classes (Skocpol 1979, 29).[^2] The point applies with particular force to the fiscal crises examined here, since the crown's creditors were often its own subjects, and the terms on which they lent determined what the state could afterwards demand of them.[^2][^3]
+
+---
+
+[^1]: Charles Tilly, *The Formation of National States in Western Europe* (Princeton: Princeton University Press, 1975), 42.
+[^2]: Theda Skocpol, *States and Social Revolutions* (Cambridge: Cambridge University Press, 1979), 29.
+[^3]: Ibid., 31.
+
+[[page 34]]
+
+Reinhard Bendix's study of nation building provides a further frame for the argument. Bendix showed that the claims of rulers on their subjects were justified in ideological terms that changed over time, and that the justifications were tied to the sharing of burdens and benefits between crown and estates (Bendix 1964, 74).[^4] In the Castilian case that sharing was negotiated in the cortes, where the grant of revenue was exchanged for concessions, and where the crown's borrowing was discussed as a set of promises that the estates were asked to underwrite.
+
+Ernest Gellner's account of the nation and the state points in a similar direction, though from a different angle. Gellner argued that the modern state rested on the capacity to organize and to educate its population, and that this capacity was built on the foundations of administration that earlier rulers had established for other purposes (Gellner 1983, 48).[^5] The administrative apparatus that the crown created to manage its debts was one such foundation. The registers of asientos, the officials who kept them, and the tribunals that enforced them were not only instruments of finance but also the first organized knowledge of the state's own obligations.[^6]
+
+Max Weber's account of the bureaucratic state supplies the vocabulary for describing these changes. Weber distinguished between the rule of tradition and the rule of rational administration, and he argued that the calculable administration of the state was made possible by the monetary economy that the state itself helped to create (Weber 1978, 956).[^7] The argument is a familiar one, but it can be made more precise by looking at the moments when calculation broke down and the crown was forced to restructure its debts.
+
+---
+
+[^4]: Reinhard Bendix, *Nation-Building and Citizenship: Studies of Our Changing Social Order* (New York: Wiley, 1964), 74.
+[^5]: Ernest Gellner, *Nations and Nationalism* (Ithaca: Cornell University Press, 1983), 48.
+[^6]: Ibid., 52.
+[^7]: Max Weber, *Economy and Society* (Berkeley: University of California Press, 1978), 956.
+
+[[page 35]]
+
+Karl Polanyi's account of the self-regulating market offers the economic counterpart to these political arguments. Polanyi argued that the market was an institution that depended on deliberate political support, and that the support was often provided by states that needed the resources the market could yield (Polanyi 1944, 73).[^8] Polanyi's emphasis on the state is sometimes read as a claim about the nineteenth century alone, but the early modern fiscal crises show the same dependence at an earlier date. The crown's bonds were a market in promises, and the promises were valuable only so long as the crown could be relied upon to collect what it had pledged.
+
+Fernand Braudel's study of the circulation of money and credit makes the same point from the side of the merchant. Braudel showed that the great bankers of the period moved money through the bonds of princes and cities, and that their profits depended on the political risk of the sovereigns they lent to (Braudel 1982, 230).[^9] The merchant's credit and the crown's credit were therefore linked, since a fiscal crisis in one could bring down the other.
+
+Ada Thornfield's reconstruction of the English land market, which I read in its early form before it was published, draws a comparable line between fiscal demand and the making of calculable claims. Thornfield argued that rent was made calculable through courts and leases, and that the state's need for revenue shaped the forms in which the claim was made (Thornfield 1978, 43).[^10] The Castilian evidence is different, since the land at issue was controlled by the crown's creditors rather than by English landlords, but the logic of the argument is similar.[^11]
+
+---
+
+[^8]: Polanyi, *The Great Transformation*, 73.
+[^9]: Fernand Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce* (New York: Harper & Row, 1982), 230.
+[^10]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 43.
+[^11]: Ada Thornfield, "Enclosure, Rent and the Politics of the Land Market," *Agrarian Review* 9, no. 1 (1986): 118.
+
+[[page 36]]
+
+Miriam Vance's recent essay on markets as social institutions asks a related question, namely how the institutions of exchange were made, and it argues that the relations of obligation between lenders and borrowers sustained the market in ways that a purely economic account cannot describe (Vance 1984, 213).[^12] The essay is persuasive, but its account of the state is thin.[^13] The obligations it describes were enforced by courts, tax officers and royal creditors, and the enforcement was an activity of the state as much as of the community. The fiscal crisis is the point at which that enforcement became visible, since it was in the crisis that the crown's claims on its subjects had to be defended.[^14]
+
+The argument of this article can therefore be stated in three propositions. First, the fiscal crises of the early modern state were occasions on which the institutions of credit were tested and reshaped. Second, the borrowing of the crown was a means by which future revenue was committed in advance, and this commitment depended on coercive capacity that the crown was seeking to extend. Third, the institutions that emerged from the crises, including registers, tribunals and funded debts, became the infrastructure on which later markets in credit were built. These propositions are not a theory of the market, but they are a prerequisite for one.
+
+---
+
+[^12]: Miriam Vance, "Markets as Social Institutions: Notes toward a Sociology of Exchange," *Journal of Economic Sociology Quarterly* 6, no. 3 (1984): 213.
+[^13]: Ibid., 216.
+[^14]: Tilly, *The Formation of National States in Western Europe*, 44.
+
+References
+
+Bendix, Reinhard. 1964. *Nation-Building and Citizenship: Studies of Our Changing Social Order*. New York: Wiley.
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Gellner, Ernest. 1983. *Nations and Nationalism*. Ithaca: Cornell University Press.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Skocpol, Theda. 1979. *States and Social Revolutions*. Cambridge: Cambridge University Press.
+Thornfield, Ada. 1978. "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate." *Agrarian Review* 3, no. 2: 41–58.
+Tilly, Charles. 1975. *The Formation of National States in Western Europe*. Princeton: Princeton University Press.
+Weber, Max. 1978. *Economy and Society*. Berkeley: University of California Press.

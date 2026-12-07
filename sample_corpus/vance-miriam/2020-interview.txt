@@ -1,0 +1,88 @@
+[[page 1]]
+
+Q: Your 1993 book is still the work most people cite when they talk about the moral economy of credit. Looking back, what did it get right?
+
+A: It got right that lending is not only an exchange of money for a promise. A loan is a claim on another person's future, and the claim only works if a community recognizes it. I still think that is true. Polanyi made the general point that markets need political support, and I wanted to show that the support reaches all the way down to the kitchen table, where households decide which debts they will honour first.[^1]
+
+Q: And what did it get wrong?
+
+A: I was too gentle with it. I wrote as if the obligations were mutual, and in many of the cases I studied they were not. The creditor held a claim that the courts would enforce, and the debtor held a reputation that could be lost. When I revisited the records for the 2010 article, I found that the moral language of the village had been used by lenders as much as by borrowers, and that it was often the lender who determined when obligation had been broken.[^2]
+
+Q: Is that a change of mind, or a change of evidence?
+
+A: Both, I suppose. The evidence came from the court books and the estate papers, which I had read in the 1990s but had read for other purposes. The change of mind came when I put those records alongside Thornfield's work on ground rent, which had made me see that the calculable claim and the customary claim were held together by the same courts. Once you see that, the idea of a neutral moral economy becomes hard to defend.[^3]
+
+---
+
+[^1]: Polanyi, *The Great Transformation*, 75.
+[^2]: Miriam Vance, "Revisiting the Moral Economy of Credit," *Journal of Economic Sociology Quarterly* 28, no. 4 (2010): 564.
+[^3]: Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration," in *Markets Before Modernity*, ed. J. Hallam (Leeds: Northgate Press, 1997), 88.
+
+[[page 2]]
+
+Q: You have been critical of Daniel Okafor's fiscal account for a long time. Has your view changed since his book on the sovereign market?
+
+A: Not much, though I have been fairer to him. His book argues that the self-regulating market depends on the fiscal capacity of the state, and I think that is largely right for public debt and for the registers of land. What it does not do is explain the private loans. Okafor's argument fails to take account of the reputational and kinship bonds that secured most of the credit in rural England before any register existed, and I said so in the review I wrote at the time.[^4]
+
+Q: Some of your readers think you and Okafor are arguing about the same thing from different ends.
+
+A: We are, in a way. He starts from the state and asks what it could tax; I start from the household and asks what it could owe. The two starting points meet at the court, but they do not meet anywhere else. I would be happy to be shown that the fiscal account explains the private loans, but so far the evidence has pointed the other way.[^5]
+
+Q: Does Bourdieu help you with the household side?
+
+A: He helps with the question of how reputation is converted into advantage. I still think his account of symbolic capital is one of the most useful tools we have, though I suspect he understates how contested the classifications are. In a village, the classification of a debtor as honest or dishonest is argued over in the alehouse and the vestry, and that argument is part of the credit relation itself.[^6]
+
+---
+
+[^4]: Daniel Okafor, *The Sovereign Market: Fiscal Capacity and the Limits of Exchange* (Chicago: Alder Press, 2012), 144.
+[^5]: Okafor, "The Fiscal Origins of the Land Market," in *Fiscal Histories of Europe*, ed. Ruth Ainsley (Oxford: Harrow Books, 2003), 101.
+[^6]: Pierre Bourdieu, *Distinction: A Social Critique of the Judgement of Taste*, trans. Richard Nice (Cambridge, MA: Harvard University Press, 1984), 292.
+
+[[page 3]]
+
+Q: You have written that Zelizer's earmarking helped you see the ambiguity of obligation. Can you say more?
+
+A: Zelizer shows that households give money a meaning by assigning it. A loan is one such assignment, and the same assignment can protect a family or trap it. The recognition that makes earmarking work is social, and social recognition can be unevenly distributed. When a lender earmarks a debtor's wages for repayment, the community may accept that as fair, but the debtor may experience it as a loss of control over the household's future.[^7]
+
+Q: Granovetter's embeddedness is the usual reference point for this kind of work. Does it still serve?
+
+A: It serves as a starting point. Granovetter taught a generation of sociologists that economic action is situated in networks, and that the networks matter. But the networks have to be explained, and they are not simply there. For credit they carry obligation, and obligation can be used by the powerful as readily as by the weak.[^8]
+
+Q: Polanyi is the other constant. How do you read him now?
+
+A: As a more radical writer than people often allow. He thought the market had to be made and defended, and that the making often involved violence. I think that is still the right reading, and it is the reason I have come back to him more often in recent years, even when I disagree with the way he framed the state.[^9]
+
+---
+
+[^7]: Viviana Zelizer, *The Social Meaning of Money* (New York: Basic Books, 1994), 14.
+[^8]: Mark Granovetter, "Economic Action and Social Structure: The Problem of Embeddedness," *American Journal of Sociology* 91, no. 3 (1985): 487.
+[^9]: Polanyi, *The Great Transformation*, 130.
+
+[[page 4]]
+
+Q: Your recent work pays more attention to finance and to the institutions above the household. Is that a shift in emphasis?
+
+A: It is. Arrighi's long century showed that financial arrangements move claims from one power to another, and the household loan is at the bottom of that chain. You cannot understand the bond market without understanding the obligations that fed it.[^10]
+
+Q: Braudel is often cited by people who write about this period. Do you see him as a guide?
+
+A: Yes, though I would not want to overstate it. Braudel showed that the market was one layer of economic life among others and that the layers coexisted for centuries. That is exactly what I see in the credit records. The village loan, the merchant's bill and the state's bond were different layers, and their rules were different, but they were connected at every point.[^11]
+
+Q: Last question. What would you tell a student who wants to work on credit now?
+
+A: Go to the records first, and read them for the moments when a debt was contested, because the contests show you who held the power. Read Thompson for the sense of moral economy, and then read Tilly for the state. But do not trust any account, mine included, that treats obligation as simply shared.[^12]
+
+---
+
+[^10]: Arrighi, *The Long Twentieth Century*, 6.
+[^11]: Fernand Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce* (New York: Harper & Row, 1982), 455.
+[^12]: E. P. Thompson, "The Moral Economy of the English Crowd in the Eighteenth Century," *Past & Present* 50 (1971): 76.
+
+References
+
+Arrighi, Giovanni. 1994. *The Long Twentieth Century: Money, Power, and the Origins of Our Times*. London: Verso.
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Granovetter, Mark. 1985. "Economic Action and Social Structure: The Problem of Embeddedness." *American Journal of Sociology* 91, no. 3: 481–510.
+Okafor, Daniel. 2012. *The Sovereign Market: Fiscal Capacity and the Limits of Exchange*. Chicago: Alder Press.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Vance, Miriam. 2010. "Revisiting the Moral Economy of Credit." *Journal of Economic Sociology Quarterly* 28, no. 4: 563–90.

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <teiHeader xml:lang="en">
+    <fileDesc>
+      <titleStmt><title level="a" type="main">Markets and Moral Economy</title></titleStmt>
+      <sourceDesc><biblStruct><analytic>
+        <author><persName><forename type="first">Ada</forename><surname>Reader</surname></persName></author>
+      </analytic><monogr><imprint><date type="published" when="1975"/></imprint></monogr></biblStruct></sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <body>
+      <div xmlns="http://www.tei-c.org/ns/1.0">
+        <head n="1">Introduction</head>
+        <p>The disembedding of the market was, as argued <ref type="bibr" target="#b0" coords="1,100.0,200.0,60.0,10.0">(Polanyi, 1944)</ref>, a political project.<ref type="foot" target="#foot_0">1</ref> Later work extended this view, and <ref type="bibr" target="#b1" coords="1,100.0,230.0,120.0,10.0">Thompson (1971)</ref> described the crowd as a moral actor.</p>
+        <p>The argument returns on a later page <ref type="bibr" target="#b1" coords="2,100.0,120.0,60.0,10.0">(Thompson 1971)</ref> and is joined by a note.<ref type="foot" target="#foot_1">2</ref></p>
+        <note xml:id="foot_0" place="foot" n="1" coords="1,72.0,700.0,400.0,10.0">Karl Polanyi, <hi rendition="#italic">The Great Transformation</hi> (Boston, 1944), 57.</note>
+        <note xml:id="foot_1" place="foot" n="2" coords="2,72.0,700.0,400.0,10.0">Ibid., 60.</note>
+      </div>
+    </body>
+    <back>
+      <div type="references">
+        <listBibl>
+          <biblStruct xml:id="b0" coords="3,72.0,100.0,400.0,24.0">
+            <analytic/>
+            <monogr>
+              <title level="m">The Great Transformation</title>
+              <author><persName><forename type="first">Karl</forename><surname>Polanyi</surname></persName></author>
+              <imprint><date type="published" when="1944"/></imprint>
+            </monogr>
+            <note type="raw_reference">Polanyi, K. (1944). The Great Transformation. Boston: Beacon.</note>
+          </biblStruct>
+          <biblStruct xml:id="b1" coords="3,72.0,140.0,400.0,24.0">
+            <analytic>
+              <title level="a" type="main">The moral economy of the English crowd in the eighteenth century</title>
+              <author><persName><forename type="first">E</forename><forename type="middle">P</forename><surname>Thompson</surname></persName></author>
+            </analytic>
+            <monogr><title level="j">Past and Present</title><imprint><date type="published" when="1971"/></imprint></monogr>
+          </biblStruct>
+          <biblStruct xml:id="b2" coords="3,72.0,180.0,400.0,24.0">
+            <analytic/>
+            <monogr>
+              <title level="m">Capital</title>
+              <author><persName><forename type="first">Karl</forename><surname>Marx</surname></persName></author>
+              <imprint><date type="published" when="1867"/></imprint>
+            </monogr>
+          </biblStruct>
+        </listBibl>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,66 @@
+[[page 301]]
+
+Historical sociology has long been divided between those who treat markets as the engine of modern politics and those who treat states as the real authors of economic life. The division is older than the discipline. Marx's account of primitive accumulation presented the coercive reordering of property as the prelude to market society (Marx 1867, 899), while Weber's typology of domination placed the calculable economy inside an apparatus of rule that it could not itself supply (Weber 1922, 213). This article argues that the two positions are better read as descriptions of a single process, in which the fiscal and military capacities of states determined which kinds of market could emerge at all.
+
+The point has been made in various forms. Charles Tilly's account of European state formation argued that war making and the extraction of resources from rural populations were the basic activities of the early modern state, and that the market institutions of the period were in large part by-products of those activities (Tilly 1990, 22).[^1] Tilly's account is persuasive, but it leaves the agrarian foundations of extraction less developed than they might be. Thornfield's (1978) reconstruction of agrarian origins gives those foundations a more precise form, showing how the claim to rent was made calculable through courts, leases and fiscal demands.[^2] The argument of this article builds on that reconstruction while pressing a larger claim about the relation between fiscal capacity and the institutions of exchange.
+
+---
+
+[^1]: Charles Tilly, *Coercion, Capital, and European States, AD 990–1990* (Cambridge, MA: Blackwell, 1990), 22.
+[^2]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 43.
+
+[[page 302]]
+
+Perry Anderson's study of the absolutist state provides a useful starting point for the comparison. Anderson argued that the absolutist monarchies of early modern Europe were a response to the crisis of the feudal aristocracy, and that they combined a centralizing bureaucracy with the continued extraction of rents from the nobility and the peasantry (Anderson 1974, 18).[^3] The argument is powerful but it treats the bureaucracy as a means of preserving an existing class order. The fiscal records of the period suggest that bureaucracy also reorganized that order, by making some claims on land legible to the state and others not.
+
+Barrington Moore's comparative study of the routes to modern politics treated the commercialization of agriculture as a decisive variable. In Moore's account the ways in which landlords converted their estates to commercial production shaped the subsequent alignment of state, class and regime (Moore 1966, 33).[^4] Moore's cases are few, and his categories are contested, but his insistence that agrarian change is political in its outcomes remains a useful corrective to purely economic accounts. Thornfield has argued that the land market was itself a political achievement, constituted through specific acts of law and administration (Thornfield 1986, 118).[^5] The two arguments fit together. If the land market was politically made, then the states that made it were shaping the institutions of exchange in the same moment that they extracted from the land.
+
+---
+
+[^3]: Perry Anderson, *Lineages of the Absolutist State* (London: New Left Books, 1974), 18.
+[^4]: Barrington Moore, Jr., *Social Origins of Dictatorship and Democracy* (Boston: Beacon Press, 1966), 33.
+[^5]: Ada Thornfield, "Enclosure, Rent and the Politics of the Land Market," *Agrarian Review* 9, no. 1 (1986): 118.
+
+[[page 303]]
+
+Michael Mann's sources of social power offer a more general framework for the same problem. Mann distinguished between the despotic power of the state, which rests on its capacity to act without negotiating with civil society, and its infrastructural power, which rests on its capacity to penetrate and coordinate the society it governs.[^6] The distinction matters for the land market because a register of titles, a cadastre and a court that enforces leases are all forms of infrastructural power, and each of them makes claims on the land legible to the state and to buyers alike. A state that could tax a landlord's rent without knowing the size of his holding would have little use for a market in land, whereas a state that could measure and enforce the claim would find such a market a valuable instrument.
+
+Norbert Elias traced a related transformation in the courts of early modern Europe. As Elias (1939) showed, the growing demand for self-restraint and predictable conduct among the nobility was closely connected to the need of rulers for reliable revenue, and the courtly habits of calculation gradually spread into the wider society.[^7] The argument is not an economic one in any narrow sense, but it helps to explain why the land market could become a norm of conduct rather than a sequence of violent seizures.
+
+Michael Hechter's concept of internal colonialism describes the uneven extraction of resources from peripheral regions by a central state, and it applies with some force to the rural hinterlands of early modern Britain as well as to the Celtic fringe (Hechter 1975, 30).[^8] The point for the present argument is that extraction and integration were not opposites. The same fiscal and legal machinery that drew rent out of the periphery also linked the periphery to the central market, and the result was a political economy in which the boundary between taxation and property was constantly renegotiated.
+
+---
+
+[^6]: Michael Mann, *The Sources of Social Power*, vol. 1 (Cambridge: Cambridge University Press, 1986), 25.
+[^7]: Norbert Elias, *Über den Prozess der Zivilisation* (Basel: Haus zum Falken, 1939), 2: 312.
+[^8]: Michael Hechter, *Internal Colonialism: The Celtic Fringe in British National Development, 1536–1966* (Berkeley: University of California Press, 1975), 30.
+
+[[page 304]]
+
+Douglass North and Barry Weingast's study of the English settlement after 1688 gives this renegotiation a more precise institutional form. They argued that the constraints placed on the Crown's capacity to default on its debts made the state's commitments credible, and that the resulting reduction in the cost of borrowing encouraged the growth of a capital market (North and Weingast 1989, 804).[^9] Their argument is about public finance rather than land, but its logic applies directly to the rent that the Crown and its creditors drew from estates, because a credible state could also make its claims on land predictable.[^10]
+
+As Polanyi (1944) argued, the disembedding of the economy from its social relations required political support that markets could not produce for themselves.[^11] The argument is consistent with the North and Weingast account, since credible commitments were themselves a form of political support. Thornfield's (1978, 49) reconstruction of rent-setting in the English countryside shows the same process at the local level, where the calculable claim was secured by courts that recognized the lord's right to set new terms.[^12]
+
+The conclusion of this article is that the origins of the market economy cannot be separated from the fiscal and coercive capacities of states. Markets emerged where states could make and enforce claims on property, and they took the shape of the claims that states were prepared to recognize. The comparative task is therefore to specify the fiscal and legal institutions through which those claims were made, and to ask how the answer varied across regions with different patterns of rent and taxation.
+
+---
+
+[^9]: Douglass C. North and Barry R. Weingast, "Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England," *Journal of Economic History* 49, no. 4 (1989): 803–32.
+[^10]: Ibid., 812.
+[^11]: Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 73.
+[^12]: Thornfield, "Agrarian Origins of the Market Economy," 49.
+
+References
+
+Anderson, Perry. 1974. *Lineages of the Absolutist State*. London: New Left Books.
+Elias, Norbert. 1939. *Über den Prozess der Zivilisation*. Basel: Haus zum Falken.
+Hechter, Michael. 1975. *Internal Colonialism: The Celtic Fringe in British National Development, 1536–1966*. Berkeley: University of California Press.
+Mann, Michael. 1986. *The Sources of Social Power*, vol. 1. Cambridge: Cambridge University Press.
+Marx, Karl. 1867. *Capital: A Critique of Political Economy*, vol. 1. Hamburg: Otto Meissner.
+Moore, Barrington, Jr. 1966. *Social Origins of Dictatorship and Democracy*. Boston: Beacon Press.
+North, Douglass C., and Barry R. Weingast. 1989. "Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England." *Journal of Economic History* 49, no. 4: 803–32.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Thornfield, Ada. 1978. "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate." *Agrarian Review* 3, no. 2: 41–58.
+Thornfield, Ada. 1986. "Enclosure, Rent and the Politics of the Land Market." *Agrarian Review* 9, no. 1: 117–20.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Weber, Max. 1922. *Wirtschaft und Gesellschaft*. Tübingen: J. C. B. Mohr.

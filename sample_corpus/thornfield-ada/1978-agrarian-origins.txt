@@ -1,0 +1,72 @@
+[[page 41]]
+
+The question of how a market economy emerged out of an agrarian society has occupied students of economic life since the first systematic attempts to explain the wealth of nations. Adam Smith's answer, which located the origins of exchange in a "propensity to truck, barter, and exchange one thing for another," has often been read as a natural history of commerce rather than as a history in the proper sense.[^1] It treats the market as the expression of a universal human disposition, and it leaves the peasant household, the manorial court and the parish vestry largely outside its frame. The argument of this article is that the transition from feudal obligation to commodity exchange cannot be understood without attention to the disposition of rent, and that rent was from the start a political rather than a natural category.
+
+The sharper challenge came from Marx. In the closing chapters of the first volume of *Capital*, he insisted that the separation of the direct producer from the means of production was accomplished through violence, legislation and the expropriation of common rights, rather than through the gentle accumulation of thrift (Marx 1867, 873–76). The phrase "so-called primitive accumulation" has since been quoted so often that its empirical content has become difficult to see. What Marx described was a particular re-sorting of claims on the produce of the land, and the historian's task is to recover the exact instruments by which those claims were redistributed.
+
+Maurice Dobb's (1946) account organized the twentieth-century debate around the decline of feudal dues and the differentiation of the peasantry into a small class of accumulating farmers and a large class of wage-dependent labourers.[^2] For Dobb the motive force lay within the mode of production itself: the lords sought to extract ever higher money rents, the peasants resisted, and the resulting pressure transformed the feudal economy from within. The virtue of this approach was its insistence that change had internal causes. Its weakness, as several critics noted at once, was that it made the expansion of trade appear almost incidental.
+
+Paul Sweezy's rejoinder took exactly this point as its starting place. He argued that the decisive element was the growth of long-distance and town-based trade, which dissolved the local bonds of the manor from outside, and that Dobb had underestimated the commercial revolution of the late medieval period (Sweezy 1950, 135).[^3] The exchange established that the question could not be settled by reference to production alone.
+
+---
+
+[^1]: Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations* (London: W. Strahan and T. Cadell, 1776), bk. 1, ch. 2.
+[^2]: Maurice Dobb, *Studies in the Development of Capitalism* (London: Routledge, 1946), 7.
+[^3]: Paul M. Sweezy, "A Critique," *Science and Society* 14, no. 2 (1950): 134–40.
+
+[[page 42]]
+
+Max Weber approached the same problem from another direction. His essay on the Protestant ethic (Weber 1905; Tawney 1926) asked why a rational orientation to profit appeared in some religious communities earlier than in others, but its implicit question concerned the prior social conditions under which a calculating ethic could become dominant. Weber himself was careful on this point. In *Economy and Society* he distinguished between the formal rationality of accounting and the substantive rationality of the household, and he insisted that the first had to be grafted onto an existing order of legitimate authority (Weber 1922, 85–86). Tawney's own study of the rise of capitalism, which attended to the moral vocabulary of usury and the just price, made a similar point from the English side (Tawney 1926, 46).
+
+The difficulty is that the rational ethic has tended to be discussed as though it were an independent cause, rather than as a response to the reorganization of land. Consider the division of labour that Smith celebrated in the opening pages of the *Wealth of Nations*. The celebrated pin factory[^4] supplied the model for a whole theory of productivity, yet the workers in such a shop were themselves the children of a rural labour market that had been recently created by enclosure and by the poor laws. The productivity gains of the workshop presupposed a supply of labour that was legally free to sell itself and economically compelled to do so.
+
+Tawney's (1912) earlier study of the agrarian problem in the sixteenth century offers the empirical basis for this argument. He documented the conversion of arable to pasture, the eviction of tenants by lords who wished to raise rents, and the transformation of customary holdings into leaseholds whose terms were set by the market.[^5] Tawney was not writing a theory of the market, but his evidence shows that rent was the mechanism through which customary usufruct became a commercial claim.
+
+---
+
+[^4]: Smith, *Wealth of Nations*, bk. 1, ch. 1.
+[^5]: R. H. Tawney, *The Agrarian Problem in the Sixteenth Century* (London: Bell, 1912), 112–14.
+
+[[page 43]]
+
+Karl Polanyi's reading of the same transition is more sweeping. As Polanyi (1944) argued, the commodification of land, labour and money was not a spontaneous outgrowth of trade but a deliberate political project, one that required the creation of a self-regulating market where none had existed.[^6] For present purposes the important claim is that land was the last and most resisted of the fictitious commodities, because its enclosure necessarily displaced people who had living claims on it.[^7]
+
+Eric Kerridge's (1967) quantitative reconstruction of the agricultural revolution complicates this picture in a useful way. Kerridge showed that the improvement of arable and the consolidation of holdings proceeded unevenly across counties, and that the timing of rent increases depended more on local court practice than on any general national rule.[^8]
+E. P. Thompson's (1963) account of the making of the English working class is not primarily about the countryside, yet it supplies a necessary complement to the agrarian argument. Thompson showed that the artisans and cottagers who became industrial workers did so with a memory of customary rights, and that this memory shaped their resistance to new forms of wage discipline.[^9] The agrarian and the urban histories thus meet in the experience of dispossession, which was felt as a violation of expectations rather than merely as an economic loss.
+
+The volume edited by Rodney Hilton gathered together the principal contributions to the debate in its most developed form, and it remains the best entry point for readers who want to follow the argument from its origins (Hilton 1976).[^10]
+---
+
+[^6]: Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 57.
+[^7]: Ibid., 61.
+[^8]: Eric Kerridge, *The Agricultural Revolution* (London: Allen & Unwin, 1967), 226.
+[^9]: E. P. Thompson, *The Making of the English Working Class* (London: Victor Gollancz, 1963), 231.
+[^10]: Rodney Hilton, ed., *The Transition from Feudalism to Capitalism* (London: New Left Books, 1976), 1–10; see also Maurice Dobb, *Studies in the Development of Capitalism* (London: Routledge, 1946), 212.
+
+[[page 44]]
+
+The argument can be stated briefly. Rent is the point at which the internal and the external accounts of agrarian change meet, because it is at once a payment for the use of land, a claim on the labour of those who work it, and a figure that the market can register. Smith himself observed that landlords "love to reap where they never sowed" (Smith 1776: 248), and in doing so he identified the feature of rent that made it so difficult to reconcile with a theory of exchange grounded in labour and utility.
+
+Marx's treatment of the question is more ambitious. He argued that the form of rent determines the form in which the surplus is extracted from the direct producer, and that the transition from one form to another is therefore a transition in the social relations of production (Marx 1867, 781).[^11] The implication, which Marx did not fully develop, is that the market in land is not simply a neutral arena in which pre-existing prices are discovered. It is a set of practices by which the rights to a surplus are registered, contested and enforced.[^12]
+
+I have tried to show that the transition debate can be advanced by treating rent as its analytical hinge. The task for future work is to specify the local institutions through which rent was set, and to ask how far the outcome of the struggle over those institutions shaped the subsequent trajectory of each region. Until that work is done, the market economy will continue to appear as a product of exchange, when it was in large part a product of rent.
+
+---
+
+[^11]: Karl Marx, *Capital: A Critique of Political Economy*, vol. 1 (Hamburg: Otto Meissner, 1867), 781.
+[^12]: Ibid., 783.
+
+References
+
+Dobb, Maurice. 1946. *Studies in the Development of Capitalism*. London: Routledge.
+Hilton, Rodney, ed. 1976. *The Transition from Feudalism to Capitalism*. London: New Left Books.
+Kerridge, Eric. 1967. *The Agricultural Revolution*. London: Allen & Unwin.
+Marx, Karl. 1867. *Capital: A Critique of Political Economy*, vol. 1. Hamburg: Otto Meissner.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Smith, Adam. 1776. *An Inquiry into the Nature and Causes of the Wealth of Nations*. London: W. Strahan and T. Cadell.
+Sweezy, Paul M. 1950. "A Critique." *Science and Society* 14, no. 2: 134–40.
+Tawney, R. H. 1912. *The Agrarian Problem in the Sixteenth Century*. London: Bell.
+Tawney, R. H. 1926. *Religion and the Rise of Capitalism*. London: John Murray.
+Thompson, E. P. 1963. *The Making of the English Working Class*. London: Victor Gollancz.
+Weber, Max. 1905. "Die protestantische Ethik und der Geist des Kapitalismus." *Archiv für Sozialwissenschaft und Sozialpolitik* 20–21.
+Weber, Max. 1922. *Wirtschaft und Gesellschaft*. Tübingen: J. C. B. Mohr.

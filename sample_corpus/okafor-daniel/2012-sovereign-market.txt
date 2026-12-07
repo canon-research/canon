@@ -1,0 +1,43 @@
+[[page 140]]
+
+Modern economic life depends on the claim that exchange is voluntary, that prices are the product of agreement between free parties, and that the state's role is to enforce the agreements that result. The claim is attractive because it is partly true. Markets do depend on enforceable contracts, and contracts do depend on institutions that the parties did not themselves create. What the claim tends to obscure is the historical process by which the institutions were built, and the extent to which their form was shaped by the fiscal and coercive needs of states. This book is about that process, and about the limits it places on any account of the market as a self-sustaining order.[^1]
+
+The argument begins with the observation that the sovereign state was never a passive guarantor of exchange. Karl Polanyi argued that the self-regulating market was an institution that required deliberate political support, and that the disembedding of the economy from social relations was accomplished by the state as well as by merchants (Polanyi 1944, 57).[^2] The point is often read as a critique of liberal economics, but it has a more specific historical content. It suggests that the claims on property that markets require were themselves the product of administrative choices, and that those choices could be made in more than one way.
+
+Adam Smith made a version of the same observation two centuries earlier. His account of the division of labour and of the extent of the market assumed that the market could only expand as far as the authority of the state permitted, and his discussion of the duties on land and rent showed how fiscal demand could alter the terms on which property was held.[^3] Smith is often cited as the author of the self-regulating market, but his own writing suggests that the market was always a field of public regulation.
+
+[[page 141]]
+
+Jeffrey Herbst's comparative study of Africa offers a striking example of the same problem in a different setting. Herbst argued that the African state had difficulty extracting revenue from rural populations because the distances were large and the administrative apparatus thin, and that the resulting weakness of the state shaped the patterns of property and exchange that developed in the countryside (Herbst 2000, 12).[^4] The point is not that African markets were absent but that their institutions had to be built under conditions that European states had largely overcome. The comparison is illuminating precisely because it shows what the European case required.
+
+Michael Hechter's concept of internal colonialism is relevant to the same argument. Hechter described the uneven incorporation of peripheral regions into a central economy, and the means by which a central state drew resources from the periphery while limiting the political rights of its inhabitants (Hechter 1975, 30).[^5] The mechanism was often fiscal, and it depended on the recognition of claims on the land that the periphery could not easily contest. The process is therefore one in which the market and the state were not opposed but mutually constitutive.
+
+[[page 142]]
+
+Karl Marx's account of primitive accumulation placed the violent separation of producers from the means of production at the origin of the capitalist market.[^6] The argument is familiar, but it acquires a new significance when read alongside the fiscal history of the state. The expropriation of common rights was often carried out through legal instruments, and the courts that enforced those instruments were part of the same administrative apparatus that collected taxes. Marx's violence was thus not only a matter of force but of procedure, and the procedure was a product of state power.
+
+Ada Thornfield's work on agrarian origins has made this point with particular care. She argued that the price of land was not revealed by the market but produced through a sequence of legal settlements and fiscal demands, and that rent was the mechanism through which the claims were made calculable (Thornfield 2004, 88–91).[^7] Her earlier study of the long transition extended the argument into the financial circuits that later connected rural claims to the wider economy (Thornfield 1997, 206).[^8] The present book takes these arguments as a starting point, but it asks how the state itself was organized to make such claims enforceable.
+
+Tawney's study of the sixteenth century described the process from the side of the cultivator, and his account of the moral vocabulary of property is a reminder that the claims of the state were always contested (Tawney 1926, 46).[^9] The contest was not only over the level of rent or the rate of tax. It was over the principle on which property was to be held, and the outcome of that contest shaped the institutions that later became the foundations of the market.
+
+[[page 143]]
+
+The argument of this book can be stated briefly. Markets require institutions, institutions require the capacity to make and enforce claims, and that capacity is a product of the state's fiscal and coercive organization. The history of the market is therefore inseparable from the history of the state, and any account of economic life that treats the state as an external condition of exchange misreads both.
+
+Pomeranz's comparison of Europe and China raised a related question. He argued that the differences in the development of the two regions depended in part on their access to land and energy, and that the institutions governing land were shaped by those conditions as much as by law (Pomeranz 2000, 65).[^10] The present book does not dispute that conclusion. It asks instead how fiscal capacity interacted with the availability of land, and whether states with greater capacity were able to draw more rent without undermining the claims on which the market depended.
+
+Giovanni Arrighi's account of the long twentieth century suggests that the relation between the state and the market is itself historically variable. Arrighi argued that periods of material expansion gave way to periods of financial dominance, and that the state's role in each period was different (Arrighi 1994, 9).[^11] The argument is consistent with the claims of this book, and it indicates that the sovereign market is not a fixed form but a succession of arrangements in which the boundary between public and private claims is repeatedly redrawn.
+
+Notes
+
+1. Ada Thornfield, *The Price of the Ground: Land and Labour in the Making of Markets* (2004), 88.
+2. Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 57.
+3. Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations* (London: Strahan and Cadell, 1776), bk. 5, ch. 2.
+4. Jeffrey Herbst, *States and Power in Africa: Comparative Lessons in Authority and Control* (Princeton: Princeton University Press, 2000), 12.
+5. Michael Hechter, *Internal Colonialism: The Celtic Fringe in British National Development, 1536–1966* (Berkeley: University of California Press, 1975), 30.
+6. Karl Marx, *Capital*, vol. 1 (Hamburg: Otto Meissner, 1867), 874.
+7. Ada Thornfield, *The Price of the Ground: Land and Labour in the Making of Markets* (2004), 88–91.
+8. Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration" (chapter, 1997), 206.
+9. R. H. Tawney, *Religion and the Rise of Capitalism* (London: John Murray, 1926), 46.
+10. Kenneth Pomeranz, *The Great Divergence: China, Europe, and the Making of the Modern World Economy* (Princeton: Princeton University Press, 2000), 65.
+11. Giovanni Arrighi, *The Long Twentieth Century: Money, Power, and the Origins of Our Times* (London: Verso, 1994), 9.

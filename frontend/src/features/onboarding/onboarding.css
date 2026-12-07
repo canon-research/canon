@@ -1,0 +1,14 @@
+.ob { margin-top: 8px; }
+.ob h1 { font-size: 28px; margin-bottom: 4px; }
+.ob-lead { max-width: 760px; font-size: 14px; }
+.ob-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin: 18px 0 10px; }
+.ob-card { position: relative; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.ob-card h3 { margin: 0; font-size: 15px; }
+.ob-card p { margin: 0; flex: 1; }
+.ob-step { position: absolute; top: 14px; right: 16px; width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--line2); color: var(--muted); font-size: 12px; display: flex; align-items: center; justify-content: center; }
+.ob-drop { border: 1.5px dashed var(--line2); border-radius: 8px; padding: 18px 12px; text-align: center; color: var(--muted); cursor: pointer; }
+.ob-drop.on, .ob-drop:hover { border-color: var(--accent); color: var(--text); }
+.ob-ai { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 6px; padding: 8px 12px; margin: 6px 0 12px; }
+.ob-ai a { color: var(--accent); }
+.ob-next { max-width: 900px; }
+.ob-next kbd { border: 1px solid var(--line2); border-radius: 3px; padding: 0 4px; font-size: 10.5px; }

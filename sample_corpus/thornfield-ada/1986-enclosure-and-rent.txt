@@ -1,0 +1,70 @@
+[[page 117]]
+
+The conceptual difficulty of the land market has not diminished since the transition debates of the 1950s. Economists continue to treat land as a factor of production whose price is determined by its marginal product, while historians have shown repeatedly that the price of land in early modern England was fixed by custom, litigation and the bargaining power of lords and tenants. In an earlier study I argued that rent was the analytical hinge between the internal and external accounts of agrarian change (Thornfield 1978, 43).[^1] The present article takes that argument further by asking how rent was politically constituted, and by what means a land market was built out of a system that had previously denied land any such status.
+
+Smith's treatment in the *Wealth of Nations* remains the natural starting point. He classed rent with wages and profit as one of the three original sources of revenue, and he observed that the landlords "love to reap where they never sowed" (Smith 1776: 248).[^2] The phrase is rhetorically powerful, but it conceals a theoretical puzzle. If rent is a payment for a natural power of the soil, it is hard to see why it should rise over time in proportion to the improvements that tenants make with their own labour and capital. Smith acknowledged the difficulty, and his followers were divided on whether the landlord's claim could be justified at all.
+
+Smith's puzzle is one that Tawney's (1912) documentary work made concrete. Tawney showed that the rents charged on the estates of the sixteenth century were not fixed by any natural measure, but by a negotiation in which the lord's knowledge of the market and the tenant's knowledge of custom were unequally distributed. The land market, in other words, was an institution before it was a price.
+
+---
+
+[^1]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 43.
+[^2]: Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations* (London: W. Strahan and T. Cadell, 1776), bk. 1, ch. 11.
+
+[[page 118]]
+
+Marx's approach differs at the root. For him rent was not a reward for a natural power but a form of surplus that the landowner appropriates by virtue of legal ownership, and the distinction between absolute and differential rent was an attempt to explain how the claim could be sustained across lands of unequal fertility (Marx 1894, 752).[^3] The argument has a clarity that Smith's lacked, but it presupposed a state capable of defending property, and it said relatively little about how that state had been brought into being. Marx's account of primitive accumulation supplies part of the answer, yet the connection between the two accounts has rarely been drawn with care.[^4]
+
+Max Weber's typology of the appropriation of land offers a further resource. He distinguished between forms of disposition in which the holder enjoys a traditional and personal claim to the soil, and forms in which the holding becomes a transferable and calculable asset (Weber 1922, 85–86).[^5] The transition from the first to the second is precisely the transition that the land market required, and Weber's concepts make it possible to describe that movement without assuming that it occurred spontaneously.
+
+Barrington Moore's comparative study treated the commercialization of agriculture as the decisive variable in the routes to modern democracy and dictatorship. His claim was that the manner in which landlords converted their estates to commercial production determined whether the resulting political order would be liberal, conservative or fascist (Moore 1966, 33).[^6] The argument is a large one, and it is open to the objection that it generalizes from a small number of cases. Its value for the present study is that it places the land market inside a political sequence rather than beside it.
+
+---
+
+[^3]: Karl Marx, *Capital: A Critique of Political Economy*, vol. 3 (Hamburg: Otto Meissner, 1894), 752.
+[^4]: Ibid., 755.
+[^5]: Max Weber, *Wirtschaft und Gesellschaft* (Tübingen: J. C. B. Mohr, 1922), 85–86.
+[^6]: Barrington Moore, Jr., *Social Origins of Dictatorship and Democracy* (Boston: Beacon Press, 1966), 33.
+
+[[page 119]]
+
+Immanuel Wallerstein's *Modern World-System* extends the same logic to the scale of the European economy as a whole. In his account the second serfdom of eastern Europe was not a survival of feudal relations but an agrarian response to the demand for grain in the Atlantic economy, and the land market of the east was constituted by its place in a system of core and periphery (Wallerstein 1974, 97).[^7] Wallerstein's emphasis on the world scale is important, but it sometimes leaves the local institutions of rent in the background, and it is at the local level that the land market was actually made.
+
+Fernand Braudel's work on the material life of ordinary people approaches the problem from a different side. Braudel distinguished between the slow circulation of goods within peasant households and the faster exchanges of the market, and he insisted that the two coexisted for centuries without one simply displacing the other (Braudel 1979, 2: 15).[^8] Land occupied an ambiguous position in this scheme, since it was both the most stable of possessions and the object of the most frequent litigation.
+
+Eric Hobsbawm's *Age of Revolution* connected the agrarian reforms of the late eighteenth century to the wider crisis of the European old regime.[^9] His account of the period treated the abolition of dues and the enclosure of common land as parts of a single process of modernization, and it allowed the political conflicts over those measures to appear as central to the history of the period. The argument supports the view that the land market was a political achievement.
+
+---
+
+[^7]: Immanuel Wallerstein, *The Modern World-System*, vol. 1 (New York: Academic Press, 1974), 97.
+[^8]: Fernand Braudel, *Civilisation matérielle, économie et capitalisme, XVe–XVIIIe siècle*, vol. 2, *Les jeux de l'échange* (Paris: Armand Colin, 1979), 15.
+[^9]: Eric Hobsbawm, *The Age of Revolution, 1789–1848* (London: Weidenfeld and Nicolson, 1962), 201.
+
+[[page 120]]
+
+The defenders of customary rights, whom Thompson (1963) portrayed with such sympathy, tended to frame their claims in terms of use rather than of rent. Their vocabulary was that of the common and the cottage, and their petitions turned on the question of who had the right to take wood, gather fuel or graze a beast. Thompson's achievement was to show that these claims were not the residue of a dying world but a considered position about the proper relation between the labourer and the soil.[^10] The land market was therefore resisted not because it was unfamiliar but because it required that use be translated into a rent.
+
+As Polanyi (1944) argued, the translation of use into rent was part of a broader movement by which the economy was disembedded from the social relations that had previously governed it.[^11] The land market was one of the fictitious commodities on which that movement depended, and it was built through specific acts: statutes of inclosure, the standardization of leases, and the courts' recognition of a landlord's right to re-enter and to set new terms.[^12]
+
+My argument, then, is that the land market was not revealed by enclosure. It was constituted through a series of legal and political acts, each of which made some claims on the land calculable and others not. Rent was the means by which the calculable claims were fixed, and it is in the history of those acts, rather than in a general theory of scarcity, that the origins of the market economy are to be found.[^13]
+
+---
+
+[^10]: E. P. Thompson, *The Making of the English Working Class* (London: Victor Gollancz, 1963), 231.
+[^11]: Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 57.
+[^12]: Ibid., 61.
+[^13]: R. H. Tawney, *The Agrarian Problem in the Sixteenth Century* (London: Bell, 1912), 161; and Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 49.
+
+References
+
+Braudel, Fernand. 1979. *Civilisation matérielle, économie et capitalisme, XVe–XVIIIe siècle*. Vol. 2, *Les jeux de l'échange*. Paris: Armand Colin.
+Hobsbawm, Eric. 1962. *The Age of Revolution, 1789–1848*. London: Weidenfeld and Nicolson.
+Marx, Karl. 1894. *Capital: A Critique of Political Economy*, vol. 3. Hamburg: Otto Meissner.
+Moore, Barrington, Jr. 1966. *Social Origins of Dictatorship and Democracy*. Boston: Beacon Press.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Smith, Adam. 1776. *An Inquiry into the Nature and Causes of the Wealth of Nations*. London: W. Strahan and T. Cadell.
+Tawney, R. H. 1912. *The Agrarian Problem in the Sixteenth Century*. London: Bell.
+Thompson, E. P. 1963. *The Making of the English Working Class*. London: Victor Gollancz.
+Thornfield, Ada. 1978. "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate." *Agrarian Review* 3, no. 2: 41–58.
+Wallerstein, Immanuel. 1974. *The Modern World-System*, vol. 1. New York: Academic Press.
+Weber, Max. 1922. *Wirtschaft und Gesellschaft*. Tübingen: J. C. B. Mohr.

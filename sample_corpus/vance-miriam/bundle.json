@@ -1,0 +1,11 @@
+{
+  "thinker": "Vance, Miriam",
+  "fictional": true,
+  "works": [
+    {"file": "1984-markets-as-social-institutions.txt", "title": "Markets as Social Institutions: Notes toward a Sociology of Exchange", "year": 1984, "kind": "article"},
+    {"file": "1993-the-moral-economy-of-credit.txt", "title": "The Moral Economy of Credit: Embeddedness and Exchange (excerpt)", "year": 1993, "kind": "book"},
+    {"file": "2001-embedded-credit.txt", "title": "Embedded Credit: Households, Lenders and Obligation", "year": 2001, "kind": "chapter"},
+    {"file": "2010-revisiting-the-moral-economy-of-credit.txt", "title": "Revisiting the Moral Economy of Credit", "year": 2010, "kind": "article"},
+    {"file": "2020-interview.txt", "title": "Interview on Credit, Embeddedness and the Moral Economy", "year": 2020, "kind": "interview"}
+  ]
+}

@@ -1,0 +1,15 @@
+# Used only by the Vercel demo deployment (see vercel.json and api/index.py). The real package is backend/pyproject.toml.
+[project]
+name = "canon-research-demo"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.110",
+  "sqlalchemy>=2.0",
+  "python-multipart>=0.0.9",
+  "pypdf>=4.0",
+  "httpx>=0.27",
+]
+
+[tool.vercel]
+entrypoint = "api.index:app"

@@ -1,0 +1,62 @@
+[[page 411]]
+
+In an earlier study of the Castilian crown I argued that the credit of the early modern state was produced by its coercive capacity, in the sense that rulers could borrow only against revenues they were able to extract by force and administrative means (Reyes 1999, 202).[^1] The argument was intended as a correction to accounts that treated sovereign credit as a commercial achievement, but I now think it overstated the case in one important respect. The creditors who lent to princes were not simply the passive recipients of royal coercion. They had organizational resources, networks and interests of their own, and the terms on which they lent were shaped by those resources as much as by the fiscal demands of the state. This article revises the earlier account by separating the coercive from the financial sources of the crown's credit, and by asking how far each could sustain the other.
+
+The revision is prompted in part by Daniel Okafor's fiscal account of property, which has become the principal reference point for work of this kind. Okafor argued that the calculability of claims on land and other property followed from the fiscal capacity of the state, and that the tax registers which made the claims legible were the foundation of later markets (Okafor 1991, 206).[^2] His later chapter on the fiscal origins of the land market developed the argument with a precision that I find valuable, and I build on it here in a way that his own account does not fully license.[^3]
+
+---
+
+[^1]: Tomas Reyes, *Credit, Coercion and the State: Finance in the Making of Modern Europe* (London: Lantern Press, 1999), 202.
+[^2]: Daniel Okafor, "State Making and Market Institutions: Fiscal Capacity and the Land Claim," *Comparative Fiscal History* 4, no. 2 (1991): 206.
+[^3]: Okafor, "The Fiscal Origins of the Land Market," in *Fiscal Histories of Europe*, ed. Ruth Ainsley (Oxford: Harrow Books, 2003), 101.
+
+[[page 412]]
+
+Okafor's chapter argues that tax and registration created the calculable claims on which later credit depended, and that the lender's security was therefore a fiscal product (Okafor 2003, 104).[^4] For the sovereign debt of the early modern period this claim is, I think, largely correct, since the funded debts of the crown were secured on specific revenues and were recorded in registers that the officials of the treasury maintained. Where I depart from Okafor is in the treatment of the creditors themselves. The registers recorded the crown's obligations, but they did not explain why a merchant banker would accept those obligations at a given price, or why the merchant's network of correspondents could sustain a loan that no single tribunal could enforce. The fiscal state supplied the security. The financial network supplied the market in which the security was traded, and that network had logics of its own.
+
+Okafor's argument is therefore strongest where the state is the creditor, and weakest where private intermediaries mediate the relation. Miriam Vance's work on the moral economy of credit has the opposite emphasis, and I have learned from it. Vance argued that the obligations between lenders and borrowers were sustained by reciprocity and recognition, and that they could not be reduced to the calculations of the state (Vance 2001, 310).[^5] My disagreement is with the claim that such obligations were enough to explain sovereign credit, since the obligations that bound a prince to his creditors were enforced by the prince's own courts and fiscal officers.[^6]
+
+---
+
+[^4]: Okafor, "The Fiscal Origins of the Land Market," 104.
+[^5]: Miriam Vance, "Embedded Credit: Households, Lenders and Obligation," in *Economic Sociology in Transition*, ed. Helen Strand (Chicago: Lantern Academic Press, 2001), 310.
+[^6]: Ibid., 312.
+
+[[page 413]]
+
+Vance's 1993 book is the fullest statement of the moral economy approach, and its account of sovereign debt is, in my view, the weakest part of it. Vance argued that the obligations of credit were moral relations that the market could not produce for itself, and she treated the state as a source of enforcement rather than as a creditor in its own right (Vance 1993, 107).[^7] The distinction matters because the early modern crown borrowed on a large scale from merchants and bankers who were themselves organized into networks of trust, and their trust was a condition of the crown's ability to borrow. The moral economy of credit cannot be separated from the organized creditor, and the 1993 book does not say enough about how such creditors came to be.
+
+Fernand Braudel's account of the great merchants gives the missing creditors a place in the history. Braudel showed that the bankers who lent to princes operated through correspondence networks that spanned Europe, and that their decisions about lending were guided by the political risk of individual states as much as by the prices of bills and bonds (Braudel 1982, 230).[^8] This account supports the revision I propose. The crown's credit depended on coercion when it came to collecting revenues, but on the networks of creditors when it came to raising them.
+
+Tilly's account of war making provides the framework within which the two sources of credit can be related. Tilly argued that the expansion of state finance was driven by the cost of war, and that rulers borrowed in order to fight (Tilly 1990, 60).[^9] I accepted this in the 1999 book and continue to accept it here, but the cost of war did not determine the terms of loans. Those terms were negotiated between princes and their creditors, and the negotiation shows that coercion was one of several resources the crown could bring to bear.
+
+---
+
+[^7]: Vance, *The Moral Economy of Credit*, 107.
+[^8]: Fernand Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce* (New York: Harper & Row, 1982), 230.
+[^9]: Tilly, *Coercion, Capital, and European States, AD 990–1990*, 60.
+
+[[page 414]]
+
+The revision has a consequence for the question of debasement, which is the subject of the second half of this article. Debasement, the reduction of the metal content of coins, was among the commonest means by which early modern rulers relieved fiscal pressure, and it is usually explained as a fiscal expedient. The explanation is incomplete, since debasement damaged the creditors on whom the crown relied, and rulers who debased had to bargain for the renewal of credit afterwards. The bargaining shows that the fiscal expedient was also a political act, and that its costs fell on a financial network whose cooperation the crown still needed.
+
+Karl Polanyi's account of the market as a political institution supports this reading. Polanyi argued that the market depended on claims that were made and maintained by the state, and that these claims were most secure when the state could be relied upon to honour its commitments (Polanyi 1944, 73).[^10] The argument is consistent with the revision, but it also suggests that the state's commitments were themselves a market instrument, and that they could be traded only so long as the trust in the state was maintained.[^11]
+
+I conclude that sovereign credit was produced by coercion and sustained by networks. Neither source is sufficient, and the history of debasement shows that the two were in continual tension. The fiscal capacity of the state gave its debts a claim on the future, but the claim had to be traded, and the market in which it was traded had its own rules. Giovanni Arrighi's account of financial cycles suggests a similar pattern over a longer period (Arrighi 1994, 6).[^12] The next section of this article examines the evidence for that conclusion in the debasements of the 1590s and 1620s.
+
+---
+
+[^10]: Polanyi, *The Great Transformation*, 73.
+[^11]: Ibid., 75.
+[^12]: Arrighi, *The Long Twentieth Century*, 6.
+
+References
+
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Okafor, Daniel. 1991. "State Making and Market Institutions: Fiscal Capacity and the Land Claim." *Comparative Fiscal History* 4, no. 2: 201–34.
+Okafor, Daniel. 2003. "The Fiscal Origins of the Land Market." In *Fiscal Histories of Europe*, edited by Ruth Ainsley, 99–124. Oxford: Harrow Books.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Reyes, Tomas. 1999. *Credit, Coercion and the State: Finance in the Making of Modern Europe*. London: Lantern Press.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Vance, Miriam. 1993. *The Moral Economy of Credit: Embeddedness and Exchange*. New Haven: Meridian Press.
+Vance, Miriam. 2001. "Embedded Credit: Households, Lenders and Obligation." In *Economic Sociology in Transition*, edited by Helen Strand. Chicago: Lantern Academic Press.

@@ -1,0 +1,38 @@
+[project]
+name = "canon-research"
+version = "0.2.1"
+description = "Canon Research: citation ledgers, citation universes and AI-assisted analysis for deep reading"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "sqlalchemy>=2.0",
+  "python-multipart>=0.0.9",
+  "pypdf>=4.0",
+  "httpx>=0.27",
+  "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+postgres = ["psycopg[binary]>=3.1"]
+mcp = ["mcp>=1.2"]
+dev = ["pytest>=8", "httpx>=0.27", "reportlab>=4"]
+
+[project.scripts]
+canon = "canon.cli:main"
+canon-mcp = "canon.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["canon*"]
+
+[tool.setuptools.package-data]
+# filled in by the release build: the built web app and the sample corpus travel inside the wheel
+canon = ["web/**/*", "sample_corpus/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,69 @@
+[[page 201]]
+
+Modern European finance is commonly described as the product of commercial innovation: the bill of exchange, the joint-stock company and the bond market appear in such accounts as devices that lowered the cost of capital and so enabled the expansion of trade. This chapter argues that the account reverses the order of causation for the period between the sixteenth and eighteenth centuries. The instruments of credit that became the markets of later centuries were, in the first instance, the means by which rulers committed the future revenue of their subjects to the costs of war. Their commercial uses followed from that commitment, and they were shaped by the coercive capacities that the commitment presupposed.
+
+The most developed statement of the link between property and state capacity is Daniel Okafor's account of the land claim. Okafor argued that the calculability of property depended on the fiscal capacity of the state, since a state that could measure and tax a claim would also have an interest in enforcing it (Okafor 1991, 205).[^1] I build directly on that argument. If the claim on land was made calculable by the fiscal apparatus, then the claim on the revenues of the crown must have been made calculable in the same way, and the financial instruments of the period were the means by which the crown's future claims were turned into tradable assets.
+
+The step from Okafor's account of land to an account of state credit is not straightforward. Okafor's argument concerns the taxation of property, and it treats debt as a secondary instrument. The argument of this chapter reverses that emphasis. Debt was the first form in which the state's claims on the future were made to bear the weight of a market, and the taxation of land followed from the need to service those claims.[^2] I developed the fiscal side of this argument in an earlier study of the Castilian crown (Reyes 1988, 35).[^3]
+
+---
+
+[^1]: Daniel Okafor, "State Making and Market Institutions: Fiscal Capacity and the Land Claim," *Comparative Fiscal History* 4, no. 2 (1991): 205.
+[^2]: Okafor, "State Making and Market Institutions," 211.
+[^3]: Tomas Reyes, "Fiscal Crisis and the Making of the Early Modern State," *Iberian Studies in History* 7, no. 1 (1988): 35.
+
+[[page 202]]
+
+The historical material for this argument comes mainly from the fiscal records of the Spanish and Dutch crowns in the late sixteenth and early seventeenth centuries. In both cases the monarchy borrowed heavily against the revenues of towns, provinces and the church, and in both cases the terms of the loans were determined by the political bargains through which those revenues were granted. Charles Tilly's account of war making explains why the borrowing was necessary, since the competition for territory made the cost of armies the dominant expense of the early modern state (Tilly 1990, 60).[^4] It does not explain the forms the borrowing took, and it is those forms that the present chapter examines.
+
+Giovanni Arrighi's analysis of the long twentieth century provides a broader frame for the same process. Arrighi argued that the accumulation of capital in successive hegemonic centres depended on financial arrangements that were continually reconstituted by the states that governed them (Arrighi 1994, 6).[^5] The early modern case is an earlier version of that pattern, in which the financial centres of Genoa, Antwerp and Amsterdam were built upon the debts of princes and were sustained by the revenues that princes could still collect.
+
+Ada Thornfield's reconstruction of ground rent offers a useful comparison. Thornfield argued that the English rent relation was made calculable through courts and leases, and that the calculation was secured by the recognition of the lord's right to set new terms (Thornfield 1986, 118).[^6] The Spanish case differs in that the claims at issue were held by creditors rather than landlords, but the logic is similar. A claim becomes a market instrument only when a court or an administration is willing to recognize and enforce it on terms that are known in advance.[^7]
+
+---
+
+[^4]: Charles Tilly, *Coercion, Capital, and European States, AD 990–1990* (Cambridge, MA: Blackwell, 1990), 60.
+[^5]: Giovanni Arrighi, *The Long Twentieth Century: Money, Power, and the Origins of Our Times* (London: Verso, 1994), 6.
+[^6]: Ada Thornfield, "Enclosure, Rent and the Politics of the Land Market," *Agrarian Review* 9, no. 1 (1986): 118.
+[^7]: Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration," in *Markets Before Modernity*, ed. J. Hallam (Leeds: Northgate Press, 1997), 91.
+
+[[page 203]]
+
+Karl Polanyi's account of the self-regulating market supplies the theoretical premise that the argument must meet. Polanyi argued that the market was an institution that required deliberate political support, and that the claims on property which markets depend upon were created by administrative and legal acts (Polanyi 1944, 73).[^8] The argument is usually read as a claim about the liberal economy of the nineteenth century, but the early modern history of public debt shows the same dependence at an earlier date. The bonds of princes were marketable only so long as the princes could be trusted to collect what they had pledged.
+
+Miriam Vance has argued that the moral obligations of lending sustained the credit market in ways that a purely economic account could not describe (Vance 1993, 104).[^9] I find much of her argument persuasive, particularly her insistence that the obligations were enforced by institutions and not only by reputation. My disagreement is with the location of the enforcement. For sovereign debt, the enforcement was carried out by the state itself, through the tribunals, the tax farms and the funded registers that the crown created, and the household obligations that Vance describes were secondary to the claims that the crown could make on its own revenues.
+
+Max Weber's account of rational administration helps to explain the new institutions. Weber argued that the calculability of economic action depended on an administration that could maintain records and enforce rules over time, and that the monetary economy of the modern state was built on those records (Weber 1978, 956).[^10] The registers of the early modern crown were of this kind, and they were the first systematic record of the state's obligations.
+
+---
+
+[^8]: Polanyi, *The Great Transformation*, 73.
+[^9]: Miriam Vance, *The Moral Economy of Credit: Embeddedness and Exchange* (New Haven: Meridian Press, 1993), 104.
+[^10]: Max Weber, *Economy and Society* (Berkeley: University of California Press, 1978), 956.
+
+[[page 204]]
+
+Fernand Braudel's study of the merchant's credit describes the layer of finance that sat above the crown's borrowing. Braudel showed that the great bankers lent to sovereigns at rates that reflected the political risk of default, and that the profits from these loans financed the commercial exchanges of the period (Braudel 1982, 230).[^11] The sovereign's debt was therefore not a separate matter from the merchant's trade, since the one was the security on which the other was extended.
+
+Pierre Bourdieu's account of symbolic capital suggests a further way of thinking about the claim on the state. The reputation of a prince was a form of capital that could be converted into lower interest rates, and the conversion depended on the recognition of the prince's rule by other sovereigns and by the financiers who lent to them (Bourdieu 1984, 292).[^12] The recognition was itself a political act, and it is the subject of the final section of this chapter.
+
+Theda Skocpol's argument that states act with interests of their own, and that their fiscal capacities shape their relations with dominant classes, is the last premise. Skocpol's comparative study supports the claim that the financial history of a state cannot be separated from its military and administrative history (Skocpol 1979, 29).[^13] The argument of this chapter is that the credit of the early modern state was the point at which the three histories met.
+
+---
+
+[^11]: Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*, 230.
+[^12]: Bourdieu, *Distinction*, 292.
+[^13]: Theda Skocpol, *States and Social Revolutions* (Cambridge: Cambridge University Press, 1979), 29.
+
+References
+
+Arrighi, Giovanni. 1994. *The Long Twentieth Century: Money, Power, and the Origins of Our Times*. London: Verso.
+Bourdieu, Pierre. 1984. *Distinction: A Social Critique of the Judgement of Taste*. Translated by Richard Nice. Cambridge, MA: Harvard University Press.
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Okafor, Daniel. 1991. "State Making and Market Institutions: Fiscal Capacity and the Land Claim." *Comparative Fiscal History* 4, no. 2: 201–34.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Skocpol, Theda. 1979. *States and Social Revolutions*. Cambridge: Cambridge University Press.
+Thornfield, Ada. 1986. "Enclosure, Rent and the Politics of the Land Market." *Agrarian Review* 9, no. 1: 117–20.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Vance, Miriam. 1993. *The Moral Economy of Credit: Embeddedness and Exchange*. New Haven: Meridian Press.
+Weber, Max. 1978. *Economy and Society*. Berkeley: University of California Press.

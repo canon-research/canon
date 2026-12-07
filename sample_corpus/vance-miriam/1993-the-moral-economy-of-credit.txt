@@ -1,0 +1,66 @@
+[[page 101]]
+
+Credit is the part of economic life that most resists the picture of the market as an arena of anonymous exchange. A loan is a promise that is made in the present and kept in the future, and its value depends on what each party believes the other will do when the promise falls due. Economists have treated this dependence as a problem of information, to be solved by collateral, reputation or the threat of exclusion. Sociologists have tended to treat it as a problem of trust, to be explained by the networks in which lenders and borrowers are placed. This chapter argues that both approaches miss what is distinctive about credit, which is that it is a moral relation as much as a calculated one, and that its moral content is not a residue of older forms of exchange but a condition of its present operation.
+
+The argument draws on Karl Polanyi's account of the market as an institution made within a social order. Polanyi insisted that the self-regulating market required a political and legal framework that the market could not supply for itself, and that the disembedding of economic life from its social relations was an achievement of particular states and particular classes (Polanyi 1944, 73).[^1] I take this account as the starting point for a sociology of credit. If the market in general must be embedded, then the market in credit must be embedded in ways that are more specific still, because a loan is precisely a claim on the future conduct of another person.[^2]
+
+The term "embeddedness" has been given a more precise meaning by Mark Granovetter, who argued that economic action is shaped by the networks of personal relations in which it is situated, and that these relations are not reducible to the calculations of isolated actors (Granovetter 1985, 487).[^3] Granovetter's argument is powerful, but it leaves open the question of what kind of obligation the networks create. A network of acquaintances can transmit information about a borrower's reliability without itself specifying what the borrower owes. The moral economy of credit concerns that second question, and it is the question that the networks alone cannot answer.
+
+---
+
+[^1]: Polanyi, *The Great Transformation*, 73.
+[^2]: Miriam Vance, "Markets as Social Institutions: Notes toward a Sociology of Exchange," *Journal of Economic Sociology Quarterly* 6, no. 3 (1984): 213.
+[^3]: Mark Granovetter, "Economic Action and Social Structure: The Problem of Embeddedness," *American Journal of Sociology* 91, no. 3 (1985): 487.
+
+[[page 102]]
+
+Max Weber's sociology of the economy provides a different route to the same problem. Weber treated credit as one of the forms through which economic action was oriented toward expectations of conduct, and he noted that the calculability of a loan depended on the willingness of a community to enforce obligations that were not written down (Weber 1978, 319).[^4] Weber's point is often read as a claim about the rationalization of economic life, but it is equally a claim about the moral ground on which rational calculation rests. A creditor who calculates the risk of default is relying on a set of expectations about what a debtor should do, and those expectations are not themselves the product of calculation.
+
+E. P. Thompson's work on the moral economy of the crowd is the closest historical precedent for this argument. Thompson showed that the popular resistance to the market in grain was grounded in a conception of obligation that the market was expected to honour, and that the crowd's sense of injustice arose when the market appeared to break that obligation (Thompson 1971, 99).[^5] The point applies to credit with some force. Debts were not only sums owed but relations of dependence, and the default of a debtor was felt as a breach of those relations rather than as a miscalculation.
+
+The most detailed historical work on the rent relation that bears on this problem is Ada Thornfield's reconstruction of the land market. Thornfield argued that rent was made calculable through the courts, leases and customary recognition of a lord's right to set new terms, and that the calculation rested on a prior moral settlement about who could claim the surplus of the land (Thornfield 1978, 49).[^6] My argument builds directly on that reconstruction. If the rent relation was a moral settlement made calculable, then credit relations, which are also long-term claims on future product, should show the same structure, and the chapters that follow test that expectation.
+
+---
+
+[^4]: Max Weber, *Economy and Society* (Berkeley: University of California Press, 1978), 319.
+[^5]: Thompson, "The Moral Economy of the English Crowd in the Eighteenth Century," 99.
+[^6]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 49.
+
+[[page 103]]
+
+Thornfield's later work makes the same claim more forcefully. In a study of enclosure she argued that the land market was not revealed by the decline of customary rights but was constituted through specific acts of law, each of which made certain claims on land calculable and left others to custom (Thornfield 1986, 118).[^7] The political character of that constitution is the point that matters for credit. A market in credit is equally made, through the rules that determine which promises can be enforced, which kinds of security are recognized, and which debts a court will treat as binding.
+
+Daniel Okafor's account of the land claim has been the most influential attempt to explain the emergence of such rules in fiscal terms. Okafor argued that the calculability of property depended on the fiscal capacity of the state, since a state that could measure and tax a claim would also have an interest in enforcing it (Okafor 1991, 206).[^8] The argument illuminates the rent relation, but it fails to account for credit. Okafor's argument fails to explain why the obligations between lenders and borrowers were sustained where no tax was levied on them, and why the same fiscal capacity produced very different credit practices in villages that paid similar taxes. The fiscal state is a condition of the credit market, but it cannot be its explanation.
+
+Okafor's emphasis on taxation also leads him to treat debt as a fiscal instrument rather than as a relation between persons. Against this view I want to insist that the most important credit relations of the period were personal, and that their enforcement depended on reputation, kinship and the threat of exclusion from a community of exchange far more than on the instruments of the tax official.[^9]
+
+---
+
+[^7]: Ada Thornfield, "Enclosure, Rent and the Politics of the Land Market," *Agrarian Review* 9, no. 1 (1986): 118.
+[^8]: Daniel Okafor, "State Making and Market Institutions: Fiscal Capacity and the Land Claim," *Comparative Fiscal History* 4, no. 2 (1991): 206.
+[^9]: Okafor, "State Making and Market Institutions," 212.
+
+[[page 104]]
+
+The distinction between embedded and disembedded exchange has been pressed further by Pierre Bourdieu, whose analysis of the social uses of taste and distinction treats economic practice as one field among others, governed by its own forms of capital (Bourdieu 1984, 6).[^10] Bourdieu's notion of symbolic capital is useful for credit, since the reputation on which a loan depends is a form of capital that is convertible into economic advantage. My disagreement with Bourdieu concerns the extent to which the convertibility is automatic. In the credit relations I describe, reputation was rarely convertible without the mediation of kin and neighbours, and the moral conditions of exchange were therefore more contingent than his framework allows.
+
+Charles Tilly's account of the state supplies a last point of reference. Tilly argued that the extraction of resources by early modern states created the conditions under which markets in credit could be used as instruments of rule (Tilly 1990, 22).[^11] I accept the general claim, but the chapters that follow suggest that the relation ran in both directions. Credit was not only an instrument of states; it was also a means by which households held states and lenders to account.
+
+The argument of this book can therefore be stated simply. Credit is a moral economy in the sense that its operation depends on obligations that are not reducible to price, and its forms are shaped by the institutions that determine which obligations can be enforced. I have tried to show that this is true of the rural credit relations of the eighteenth and nineteenth centuries, and I believe it holds for the credit relations of the present. The rest of the book follows the argument into the institutions through which those obligations were kept, and into the moments when they broke down.[^12]
+
+---
+
+[^10]: Pierre Bourdieu, *Distinction: A Social Critique of the Judgement of Taste*, trans. Richard Nice (Cambridge, MA: Harvard University Press, 1984), 6.
+[^11]: Charles Tilly, *Coercion, Capital, and European States, AD 990–1990* (Cambridge, MA: Blackwell, 1990), 22.
+[^12]: Ibid., 24.
+
+References
+
+Bourdieu, Pierre. 1984. *Distinction: A Social Critique of the Judgement of Taste*. Translated by Richard Nice. Cambridge, MA: Harvard University Press.
+Granovetter, Mark. 1985. "Economic Action and Social Structure: The Problem of Embeddedness." *American Journal of Sociology* 91, no. 3: 481–510.
+Okafor, Daniel. 1991. "State Making and Market Institutions: Fiscal Capacity and the Land Claim." *Comparative Fiscal History* 4, no. 2: 201–34.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Thornfield, Ada. 1978. "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate." *Agrarian Review* 3, no. 2: 41–58.
+Thornfield, Ada. 1986. "Enclosure, Rent and the Politics of the Land Market." *Agrarian Review* 9, no. 1: 117–20.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Weber, Max. 1978. *Economy and Society*. Berkeley: University of California Press.

@@ -1,0 +1,50 @@
+[[page 88]]
+
+The price of land is one of the oldest puzzles in economic thought, and it is also one of the least discussed in the histories of capitalism. Most accounts of the market economy begin with goods and labour and treat land as a background condition. Yet the question of who could claim the produce of the soil, and on what terms, was decisive for the shape of every agrarian society that moved toward commercial exchange. The argument of this book is that the price of the ground was not revealed by the market but produced by it, through a long sequence of legal settlements, customary disputes and fiscal demands.
+
+Adam Smith understood the problem better than many of his successors. He treated rent as the third original source of revenue, alongside wages and profit, and he recognized that the landlord's claim was of a different kind from the claims of the labourer and the capitalist.[^1] The landlord, in Smith's famous phrase, loves to reap where he has not sown. The phrase is often read as a moral reproach, but it is better understood as a description of a claim that could be made without any corresponding exertion, and that therefore required some institution to make it effective.
+
+Marx extended the analysis in a direction Smith could not follow. For Marx the landlord's claim was a share of surplus value, and the form of that share depended on the form of the relation between the landowner and the cultivator. The separation of the producer from the means of production was, in his account, a violent process, and the rent that followed from it was a permanent record of the violence.[^2] I do not think Marx's account is complete, but it is the only account in which the price of land is shown to be a historical result.
+
+Karl Polanyi made the political character of the land market explicit. He argued that land, labour and money were fictitious commodities, in the sense that they were not produced for sale, and that their conversion into commodities required a deliberate institutional effort.[^3] The effort was not confined to the state. It involved courts, parishes, estate managers and the customs of particular villages, each of which had its own ideas about what could be sold and what could not. Polanyi's emphasis on the protective response of society to the market, which he traced through the nineteenth century, is less useful for the early period than for the later one. Yet the core claim, that the market in land was a political achievement, applies with some force to the sixteenth and seventeenth centuries as well.[^4]
+
+[[page 89]]
+
+Max Weber's sociology of domination supplies a vocabulary for the institutions that made rent possible. Weber distinguished between claims that rested on personal loyalty and claims that rested on impersonal rules, and he showed how the second kind of claim could become the basis for a calculable economic order (Weber 1922, 213). The land market required exactly this transformation. A tenant who held by custom could be evicted only by an act of will, whereas a tenant who held by lease could be evicted by the terms of a contract. The movement from one to the other was not automatic, and it was often resisted by those who had most to lose.
+
+The resistance deserves attention. In the English countryside the enclosure of common fields and the consolidation of holdings were accompanied by a long series of disputes about whether the lord's rights extended to the commons at all. These disputes were not merely legal. They reflected a conflict about the moral economy of the village, about what kinds of claims on the land were legitimate and who should have the authority to decide. E. P. Thompson's account of the eighteenth-century crowd showed how deeply this moral economy was held, and how readily it could be mobilized against changes that appeared to violate it (Thompson 1963, 231).[^5] The conflict over rent was thus part of a larger conflict over what the economy was for.
+
+R. H. Tawney saw this conflict clearly in his study of the sixteenth century. He documented the consequences of rising rents for the small peasantry, and he argued that the rhetoric of the period, with its emphasis on the duties of property, was not a mere ideology but a practical expression of a view about the proper limits of the market (Tawney 1912, 112–14).[^6] His work is often cited for its moral passion, but its analytical achievement was to show that the rent-setting process was itself a site of economic change.
+
+Kenneth Pomeranz's comparison of Europe and China extends the question beyond the North Atlantic. Pomeranz argued that the early modern economies of the Yangtze delta and of north-western Europe were more similar in their agrarian organization than is usually assumed, and that the decisive difference lay in access to new land and to coal-based energy.[^7] The comparison is contested, but it raises a useful question for the present study: how far the ability to command rent depended on the availability of land that had not yet been claimed.
+
+[[page 90]]
+
+Alexander Gerschenkron's concept of economic backwardness offers a different perspective. Gerschenkron argued that late industrializers could compensate for their disadvantages by using institutions that the early industrializers had not needed, and that the form of agrarian relations was a key determinant of which institutions would be used (Gerschenkron 1962, 7).[^8] The argument has been applied to Russia and to central Europe with considerable success, and it suggests that the land market was not a single institution but a family of arrangements, each of which had its own consequences for the course of industrial development.
+
+Karl Kautsky's agrarian question, first posed in 1899, pressed the same point from the socialist side. Kautsky asked whether the peasantry would survive the expansion of capitalist agriculture, and his answer was that the small holding would be transformed by rent and debt into something that resembled a wage relation without fully becoming one.[^9] The formulation is pessimistic, but it captures a dynamic that many later historians observed: the land market produced differentiation within the peasantry as well as between the peasantry and the landlord.
+
+Albert Hirschman's study of the arguments for capitalism before its triumph raises a question that the land market also poses. Hirschman showed that eighteenth-century writers often defended commerce on the grounds that it would soften manners and restrain the passions of the aristocracy.[^10] The argument implied that the commercialization of land would bring a more predictable and pacific social order. Whether it did so was a matter for historical investigation, and the evidence from the enclosed countryside suggests that predictability was purchased at a considerable cost in local autonomy.
+
+[[page 91]]
+
+The conclusion of this chapter is that the price of the ground must be treated as an historical category. It was shaped by the claims that lords could make, by the courts that recognized those claims, and by the customs that limited them. Each of these elements changed over time, and each varied from one region to another. The market in land was therefore not a single institution but a set of contested arrangements, and the study of those arrangements is essential to any account of the origins of capitalism.
+
+My earlier work on the transition debate argued that rent was the analytical hinge of agrarian change, and I have not altered that view.[^11] What I have tried to add here is an account of how rent was made calculable, and of the political conflicts that accompanied the process. The task for future historians is to extend this account to regions outside England and to test whether the same mechanisms operated where the moral economy was weaker, the commons less extensive and the state more directly involved in the collection of rent.
+
+The price of the ground was never simply a price. It was a record of who had won the argument about the land, and of what those winners were prepared to enforce.[^12]
+
+Notes
+
+1. Adam Smith, *An Inquiry into the Nature and Causes of the Wealth of Nations* (London: Strahan and Cadell, 1776), 13.
+2. Karl Marx, *Capital*, vol. 1 (Hamburg: Otto Meissner, 1867), 873.
+3. Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 57.
+4. Ibid., 61.
+5. E. P. Thompson, *The Making of the English Working Class* (London: Victor Gollancz, 1963), 231.
+6. R. H. Tawney, *The Agrarian Problem in the Sixteenth Century* (London: Bell, 1912), 112–14.
+7. Kenneth Pomeranz, *The Great Divergence: China, Europe, and the Making of the Modern World Economy* (Princeton: Princeton University Press, 2000), 65.
+8. Alexander Gerschenkron, *Economic Backwardness in Historical Perspective* (Cambridge, MA: Harvard University Press, 1962), 7.
+9. Karl Kautsky, *Die Agrarfrage* (Stuttgart: Dietz, 1899), 4.
+10. Albert O. Hirschman, *The Passions and the Interests: Political Arguments for Capitalism before Its Triumph* (Princeton: Princeton University Press, 1977), 58.
+11. Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration" (chapter, 1997), 205.
+12. Max Weber, *The Protestant Ethic and the Spirit of Capitalism*, trans. Talcott Parsons (London: Allen & Unwin, 1930), 54.

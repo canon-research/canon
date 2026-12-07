@@ -1,0 +1,70 @@
+[[page 301]]
+
+The sociology of markets has learned a good deal from the argument that economic action is embedded in social relations, but it has learned less about the particular relations that make credit possible. Lending is a form of exchange in which the good transferred is a promise, and in which the value of the promise depends on the willingness of a community to hold a debtor to account over time. This chapter examines the households and lending relations that sustained such promises in rural and urban settings, and it argues that the embedding of credit took a form that neither the market model nor the older accounts of gift and reciprocity can fully describe.
+
+The starting point is Karl Polanyi's claim that the market is an institution made by political and social acts rather than a natural order of exchange. Polanyi's argument about land, labour and money as fictitious commodities has been read as a critique of the liberal economy, but it also contains a specific claim about credit, since money in his account is the institution that most depends on the trust of those who hold it (Polanyi 1944, 75).[^1] The argument of my earlier study extended this point by treating the moral obligations of lending as a standing condition of the market rather than as its remainder (Vance 1993, 102).[^2] The present chapter takes that extension further, and asks how the obligations were held in place in the everyday practices of lenders and borrowers.
+
+Mark Granovetter's account of embeddedness gives the chapter its analytical vocabulary. Granovetter argued that economic action is shaped by the networks of personal relations in which actors are placed, and that these networks transmit information, expectations and sanctions that a purely market analysis would omit (Granovetter 1985, 490).[^3] The strength of this account is that it takes seriously the social content of exchange. Its weakness, for the purposes of credit, is that it treats the networks as channels for information rather than as sources of obligation, and so it does not explain why a borrower who has no further need of a lender should still feel bound to repay.
+
+---
+
+[^1]: Polanyi, *The Great Transformation*, 75.
+[^2]: Miriam Vance, *The Moral Economy of Credit: Embeddedness and Exchange* (New Haven: Meridian Press, 1993), 102.
+[^3]: Granovetter, "Economic Action and Social Structure," 490.
+
+[[page 302]]
+
+Viviana Zelizer's study of the social meaning of money provides the most useful recent treatment of this problem. Zelizer showed that households and communities do not treat money as a single undifferentiated medium but earmark it, assigning particular sums to particular obligations and relations, and that these earmarks are sustained by social recognition rather than by any intrinsic property of the currency (Zelizer 1994, 14).[^4] The point is important for credit because a loan is itself a particular earmarking of future money. The lender designates a sum for the borrower's use, and the borrower designates a part of the future income for repayment, and both designations are meaningful only within a community that recognizes them.
+
+Zelizer's argument is a direct inheritance from the sociology of Max Weber, who recognized that the calculability of economic action depended on the willingness of communities to treat certain claims as binding (Weber 1978, 319).[^5] Weber's concept of status groups, which he distinguished from class, supplies a further resource. Status groups sustain their own conventions about what may be lent and to whom, and these conventions often outlast the markets that gave rise to them.[^6] The lending relations I describe in the sections that follow are of this kind, and they cannot be understood as a simple application of the price mechanism.
+
+E. P. Thompson's concept of the moral economy also remains central here. Thompson's crowds appealed to customary obligations when the market appeared to threaten the means of subsistence, and their appeals were directed as much at the conduct of traders as at the level of prices (Thompson 1971, 88).[^7] The same appeal was made in disputes over debt, where the question was not whether a sum had been agreed but whether the lender had behaved in a way that the community recognized as fair.
+
+---
+
+[^4]: Viviana Zelizer, *The Social Meaning of Money* (New York: Basic Books, 1994), 14.
+[^5]: Weber, *Economy and Society*, 319.
+[^6]: Ibid., 932.
+[^7]: Thompson, "The Moral Economy of the English Crowd in the Eighteenth Century," 88.
+
+[[page 303]]
+
+Pierre Bourdieu's analysis of symbolic capital is the next resource. Bourdieu argued that the convertibility of reputation into economic advantage depends on the recognition of a field of practice, and that the recognition is achieved through the classifications that actors apply to one another (Bourdieu 1984, 292).[^8] Applied to lending, this means that a borrower's standing is not a personal attribute but a position that the lender and the neighbourhood jointly construct. Bourdieu's framework is a powerful account of why the same debt is treated differently in different social fields, though I suspect it understates the degree to which the classifications are contested.
+
+The contested character of credit is shown most clearly in the work of Ada Thornfield, whose reconstruction of the land market showed that rent was made calculable through specific acts of law and custom. Thornfield's later reconsideration of ground rent argued that the transition from customary tenure to a calculable claim was neither sudden nor complete, and that the calculable claim coexisted with obligations that the courts recognized only intermittently (Thornfield 1997, 88).[^9] This is precisely the situation that the credit relations of the chapter display. The lender's claim was calculable in the ledger but was enforced in the village by a set of expectations that the ledger did not record.
+
+Thornfield's account has a further implication. If the calculable claim depended on a moral settlement, then the historian must look at the settlement as well as the claim, and must ask who was party to it. The answer, in the cases examined here, is that the settlement was made between households and their neighbours, and that the courts intervened mainly when the settlement broke down.[^10]
+
+---
+
+[^8]: Bourdieu, *Distinction*, 292.
+[^9]: Ada Thornfield, "Ground Rent and the Long Transition: A Reconsideration," in *Markets Before Modernity*, ed. J. Hallam (Leeds: Northgate Press, 1997), 88.
+[^10]: Thornfield, "Ground Rent and the Long Transition," 91.
+
+[[page 304]]
+
+Daniel Okafor's fiscal account of property has been the principal rival to this approach. Okafor argued that the calculability of land and of the claims upon it followed from the fiscal needs of the state, and that the institutions of exchange took their shape from the taxes that governments were able to levy (Okafor 1991, 209).[^11] The account is illuminating for the state, but its treatment of credit is thin. Okafor's argument fails to distinguish between the debts that the state recognized, which were tax arrears and public loans, and the far more numerous private debts that were enforced by households and neighbours. Against Okafor I want to argue that the second category was the larger in both volume and social consequence, and that it cannot be derived from the fiscal demands of the state.
+
+The point has a bearing on the wider question of how markets are embedded. If credit was sustained by household obligations rather than by fiscal instruments, then the embedding of the market took place in the institutions of kinship and neighbourhood, and not only in the institutions of rule. Tilly's account of war making and state building captures part of the history, since the expansion of state finance did create new instruments of credit (Tilly 1990, 105).[^12] Yet the everyday practices of lending were not a reflection of those instruments, and the chapter treats them as a distinct domain of moral obligation.
+
+Giovanni Arrighi's account of the long twentieth century offers a broader frame for these local practices. Arrighi argued that the accumulation of capital in successive hegemonic centres depended on financial arrangements that were continually reshaped by the states that governed them (Arrighi 1994, 6).[^13] The local lending relations described here belong to an earlier and smaller scale than Arrighi's, but they show that the financial arrangements of the centre were built upon obligations that were made and kept at the level of the household.
+
+---
+
+[^11]: Okafor, "State Making and Market Institutions," 209.
+[^12]: Tilly, *Coercion, Capital, and European States*, 105.
+[^13]: Giovanni Arrighi, *The Long Twentieth Century: Money, Power, and the Origins of Our Times* (London: Verso, 1994), 6.
+
+References
+
+Arrighi, Giovanni. 1994. *The Long Twentieth Century: Money, Power, and the Origins of Our Times*. London: Verso.
+Bourdieu, Pierre. 1984. *Distinction: A Social Critique of the Judgement of Taste*. Translated by Richard Nice. Cambridge, MA: Harvard University Press.
+Granovetter, Mark. 1985. "Economic Action and Social Structure: The Problem of Embeddedness." *American Journal of Sociology* 91, no. 3: 481–510.
+Okafor, Daniel. 1991. "State Making and Market Institutions: Fiscal Capacity and the Land Claim." *Comparative Fiscal History* 4, no. 2: 201–34.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Thornfield, Ada. 1997. "Ground Rent and the Long Transition: A Reconsideration." In *Markets Before Modernity*, edited by J. Hallam, 85–112. Leeds: Northgate Press.
+Thompson, E. P. 1971. "The Moral Economy of the English Crowd in the Eighteenth Century." *Past & Present* 50: 76–136.
+Tilly, Charles. 1990. *Coercion, Capital, and European States, AD 990–1990*. Cambridge, MA: Blackwell.
+Vance, Miriam. 1993. *The Moral Economy of Credit: Embeddedness and Exchange*. New Haven: Meridian Press.
+Weber, Max. 1978. *Economy and Society*. Berkeley: University of California Press.
+Zelizer, Viviana. 1994. *The Social Meaning of Money*. New York: Basic Books.

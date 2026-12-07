@@ -1,0 +1,66 @@
+[[page 211]]
+
+Economic sociology has not yet settled whether the market is best understood as a natural order of exchange or as one institution among others through which societies organize the distribution of goods. The question is often posed as a choice between two inheritances. One treats the market as the logical residue of individual calculation; the other treats it as a historical form, dependent on the rules, customs and coercive arrangements that make exchange possible at all. This essay argues for the second inheritance. It begins from the claim that prices are never simply discovered in a market, and that they are always set within social relations that also determine who may buy, who must sell, and what obligations survive the transaction.
+
+The most sustained statement of that claim remains Karl Polanyi's argument that the self-regulating market was a novel institution of the nineteenth century, one that required the deliberate separation of economic activity from the social relations that had previously governed it.[^1] Polanyi treated land, labour and money as fictitious commodities, and his account of their making showed that the market could not regulate itself without first being constructed. The construction required law, administration and a changed understanding of what a person owed to others, and none of these could be supplied by the market.[^2]
+
+Max Weber's sociology of economic action offers a complementary starting point. Weber distinguished between the formal rationality of calculation, which measures outcomes against monetary units, and the substantive rationality of action, which measures them against ends a community values (Weber 1978, 85).[^3] The distinction is often read as a warning against applying market concepts to non-market societies. I want to read it differently, as a reminder that formal calculation depends on conditions of trust, enforcement and shared expectation that calculation does not produce for itself.
+
+---
+
+[^1]: Karl Polanyi, *The Great Transformation* (New York: Farrar & Rinehart, 1944), 71.
+[^2]: Polanyi, *The Great Transformation*, 73.
+[^3]: Max Weber, *Economy and Society* (Berkeley: University of California Press, 1978), 85.
+
+[[page 212]]
+
+Polanyi's account has a difficulty that its admirers have not always confronted. If the market was made by political acts, then the market's shape should vary with the acts that made it, and the sociologist should be able to say why one set of institutions emerged where another did not. Polanyi himself was more interested in the general movement of disembedding than in the particular forms it took, and this is why his argument, however powerful, has tended to be read as a critique of liberal economics rather than as a research programme.[^4] The programme becomes visible in the agrarian history that Ada Thornfield reconstructed in the late 1970s. Thornfield showed that the claim to rent in the English countryside was itself a social achievement, secured through leases, courts and customary recognition, and that its calculable form was the product of decisions about who could enforce what.[^5]
+
+Thornfield's work builds directly on Polanyi's insight. It takes the question of how the market was constructed and asks what the construction required in a particular place. The answer is not a single institution but a set of overlapping practices, each of which made some claims on property calculable and left others in the realm of custom. The sociologist who wants to explain the market must therefore look at the rules of tenancy and the procedures of courts as closely as at the prices that emerged from them.[^6] I take this to be the central methodological lesson of Thornfield's argument, and the one that the rest of this essay tries to extend.
+
+Mark Granovetter's later argument about embeddedness has not yet been written, but the problem it addresses is already present in these accounts. The question is how economic action is situated in networks and expectations that are not themselves economic, and whether those networks can be treated as a background to calculation or as part of its content.
+
+---
+
+[^4]: Polanyi, *The Great Transformation*, 130.
+[^5]: Ada Thornfield, "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate," *Agrarian Review* 3, no. 2 (1978): 43.
+[^6]: Thornfield, "Agrarian Origins of the Market Economy," 49.
+
+[[page 213]]
+
+E. P. Thompson's notion of a moral economy gives the problem a different emphasis. Thompson showed that the crowds of eighteenth-century England acted on a shared conception of what the market ought to do, and that their resistance to high prices was an appeal to a set of obligations, not a failure to understand the laws of supply and demand (Thompson 1971, 79).[^7] The point matters for the sociology of markets because it shows that the moral content of exchange is not a residue that disappears as markets mature. It is a standing claim that the market must answer to, and its fate depends on whether the claim is honoured.
+
+Charles Tilly's account of state formation supplies a second check on the argument. Tilly treated war making and the extraction of resources from rural populations as the basic activities of the early modern state, and he treated the markets of the period as by-products of those activities (Tilly 1975, 42).[^8] Tilly's account is persuasive about the state, but it says less about the everyday institutions through which credit and rent were actually arranged. The gap is one that a sociology of exchange can fill, and it is also one that Thornfield's work begins to close.
+
+The sociology of exchange, in this view, is the study of the social conditions under which prices become authoritative. It asks what makes a price binding, who has the power to enforce it, and what other relations are disturbed when it is enforced. Theda Skocpol's comparative work on revolution, which treated the state as an autonomous actor with its own organizational interests, also points in this direction, since it shows how the institutions of rule shape the economic claims that can be recognized (Skocpol 1979, 29).[^9]
+
+---
+
+[^7]: E. P. Thompson, "The Moral Economy of the English Crowd in the Eighteenth Century," *Past & Present* 50 (1971): 79.
+[^8]: Charles Tilly, *The Formation of National States in Western Europe* (Princeton: Princeton University Press, 1975), 42.
+[^9]: Theda Skocpol, *States and Social Revolutions* (Cambridge: Cambridge University Press, 1979), 29.
+
+[[page 214]]
+
+Reinhard Bendix's comparative study of nation building suggests a related point about the legitimacy of the claims that a market makes on its participants. Bendix showed that the extension of citizenship and the extension of economic rights were often linked, and that the terms on which workers and employers met were shaped by political conflicts over the authority of the state (Bendix 1964, 74).[^10] Bendix's argument is less concerned with the market itself than with the institutions around it, and this is precisely the emphasis that the present essay wants to take up.
+
+Fernand Braudel's treatment of the coexistence of markets and older forms of exchange makes a similar argument at a larger scale. Braudel insisted that the market was one layer of economic life among others, and that the slow circulation of goods in peasant and urban households did not simply give way to the faster exchanges of the market (Braudel 1982, 230).[^11] The implication is that the market must be studied as one of several institutions, each with its own rules, and not as the natural end point of economic development.[^12]
+
+My conclusion is therefore modest but, I think, firm. Markets are social institutions in the sense that their prices, their contracts and their sense of fair dealing are made and maintained by relations that are not themselves market relations. A sociology of exchange has to explain those relations, and the work of Polanyi and Thornfield gives it the starting point. What remains is to ask how the relations were kept in force once the market was established, and it is that question, rather than the origin of the market, that the following decades of research will need to answer.
+
+---
+
+[^10]: Reinhard Bendix, *Nation-Building and Citizenship: Studies of Our Changing Social Order* (New York: Wiley, 1964), 74.
+[^11]: Fernand Braudel, *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce* (New York: Harper & Row, 1982), 230.
+[^12]: Ibid., 233.
+
+References
+
+Bendix, Reinhard. 1964. *Nation-Building and Citizenship: Studies of Our Changing Social Order*. New York: Wiley.
+Braudel, Fernand. 1982. *Civilization and Capitalism, 15th–18th Century*, vol. 2, *The Wheels of Commerce*. New York: Harper & Row.
+Polanyi, Karl. 1944. *The Great Transformation*. New York: Farrar & Rinehart.
+Skocpol, Theda. 1979. *States and Social Revolutions*. Cambridge: Cambridge University Press.
+Thompson, E. P. 1971. "The Moral Economy of the English Crowd in the Eighteenth Century." *Past & Present* 50: 76–136.
+Thornfield, Ada. 1978. "Agrarian Origins of the Market Economy: Enclosure, Rent, and the Transition Debate." *Agrarian Review* 3, no. 2: 41–58.
+Tilly, Charles. 1975. *The Formation of National States in Western Europe*. Princeton: Princeton University Press.
+Weber, Max. 1978. *Economy and Society*. Berkeley: University of California Press.
